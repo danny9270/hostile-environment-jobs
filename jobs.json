@@ -1,5 +1,25 @@
 [
  {
+  "id": "drc-safety-assistant-radio-operator-kyiv-177308",
+  "title": "Safety Assistant (Radio Operator)",
+  "employer": "Danish Refugee Council (DRC)",
+  "category": "Security",
+  "location": "Kyiv, Ukraine",
+  "region": "Europe",
+  "contract": "National contract (3-month probation, then extendable), shift work incl. nights",
+  "salary": "From EUR 1,465 gross per month",
+  "requirements": [
+   "Able to work shifts including nights",
+   "Good working English",
+   "Basic computer skills (Excel, office tools)",
+   "Ideally 1 year experience; on-the-job training offered"
+  ],
+  "summary": "Track DRC vehicle and staff movements from the Kyiv operations room, run GPS tracking, alerts and pre-trip briefings.",
+  "closing": "2026-12-15",
+  "apply_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177308&DepartmentId=19100&MediaId=5&SkipAdvertisement=true",
+  "posted": "2026-11-29"
+ },
+ {
   "id": "drc-safety-manager-deputy-head-kyiv",
   "title": "Safety Manager (Deputy Head of Safety)",
   "employer": "Danish Refugee Council (DRC)",
@@ -78,25 +98,6 @@
   "closing": "2026-12-02",
   "apply_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177260&DepartmentId=19129&MediaId=5&SkipAdvertisement=true",
   "posted": "2026-11-25"
- },
- {
-  "id": "drc-safety-officer-el-obeid",
-  "title": "Safety Officer",
-  "employer": "Danish Refugee Council (DRC)",
-  "category": "Security",
-  "location": "El Obeid, Sudan",
-  "region": "Africa",
-  "contract": "National contract, 6 months",
-  "salary": "Not stated",
-  "requirements": [
-   "2-3 years security experience, ideally military or police; UN or INGO experience highly desirable",
-   "Degree in security management, international studies or military/police studies",
-   "Fluent English and Arabic"
-  ],
-  "summary": "Help DRC's Head of Safety & Access apply safety policies in Sudan, tracking staff movements, reporting incidents and liaising with authorities.",
-  "closing": "2026-11-28",
-  "apply_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177236&DepartmentId=19124&MediaId=5&SkipAdvertisement=true",
-  "posted": "2026-11-21"
  },
  {
   "id": "drc-hma-project-manager-damascus",
@@ -236,26 +237,6 @@
   "closing": "Rolling",
   "apply_url": "https://job-boards.greenhouse.io/errg/jobs/5388022008",
   "posted": "2026-11-03"
- },
- {
-  "id": "drc-safety-assistant-radio-operator-kyiv",
-  "title": "Safety Assistant (Radio Operator)",
-  "employer": "Danish Refugee Council (DRC)",
-  "category": "Security",
-  "location": "Kyiv, Ukraine",
-  "region": "Europe",
-  "contract": "National contract, shift work including nights",
-  "salary": "From €1,465 gross per month",
-  "requirements": [
-   "Able to work shifts, including nights",
-   "Good English",
-   "Basic computer skills including Excel",
-   "Ideally 1+ year relevant experience"
-  ],
-  "summary": "Office-based role tracking DRC vehicles and staff movements and passing on security updates and alerts.",
-  "closing": "2026-11-27",
-  "apply_url": "https://drc.ngo/jobs/job?id=176583",
-  "posted": "2026-11-01"
  },
  {
   "id": "opec-systems-eod-uxo-technician-australia",
