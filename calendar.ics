@@ -10,37 +10,6 @@ X-WR-CALDESC:Course start dates and job closing dates from hostileenvironme
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:job-drc-safety-assistant-radio-operator-kyiv@hostileenvironmentjobs.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Job closes: Safety Assistant (Radio Operator) (Danish Refugee Counc
- il (DRC))
-LOCATION:Kyiv\, Ukraine
-DESCRIPTION:Danish Refugee Council (DRC)\, Kyiv\, Ukraine\nOffice-based rol
- e tracking DRC vehicles and staff movements and passing on security update
- s and alerts.\n\nDetails and how to apply: https://hostileenvironmentjobs.
- com/jobs/drc-safety-assistant-radio-operator-kyiv/
-URL:https://hostileenvironmentjobs.com/jobs/drc-safety-assistant-radio-oper
- ator-kyiv/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-safety-officer-el-obeid@hostileenvironmentjobs.com
-DTSTAMP:20261121T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Job closes: Safety Officer (Danish Refugee Council (DRC))
-LOCATION:El Obeid\, Sudan
-DESCRIPTION:Danish Refugee Council (DRC)\, El Obeid\, Sudan\nHelp DRC's Hea
- d of Safety & Access apply safety policies in Sudan\, tracking staff movem
- ents\, reporting incidents and liaising with authorities.\n\nDetails and h
- ow to apply: https://hostileenvironmentjobs.com/jobs/drc-safety-officer-el
- -obeid/
-URL:https://hostileenvironmentjobs.com/jobs/drc-safety-officer-el-obeid/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:job-drc-hma-project-manager-damascus@hostileenvironmentjobs.com
 DTSTAMP:20261119T000000Z
 DTSTART;VALUE=DATE:20261130
@@ -173,6 +142,23 @@ DESCRIPTION:Danish Refugee Council (DRC)\, Damascus\, Syria\nRun DRC Syria'
  er-syria/
 URL:https://hostileenvironmentjobs.com/jobs/drc-country-safety-access-liais
  on-manager-syria/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:job-drc-safety-assistant-radio-operator-kyiv-177308@hostileenvironmentj
+ obs.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Job closes: Safety Assistant (Radio Operator) (Danish Refugee Counc
+ il (DRC))
+LOCATION:Kyiv\, Ukraine
+DESCRIPTION:Danish Refugee Council (DRC)\, Kyiv\, Ukraine\nTrack DRC vehicl
+ e and staff movements from the Kyiv operations room\, run GPS tracking\, a
+ lerts and pre-trip briefings.\n\nDetails and how to apply: https://hostile
+ environmentjobs.com/jobs/drc-safety-assistant-radio-operator-kyiv-177308/
+URL:https://hostileenvironmentjobs.com/jobs/drc-safety-assistant-radio-oper
+ ator-kyiv-177308/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
