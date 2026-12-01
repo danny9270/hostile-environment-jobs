@@ -23,5 +23,32 @@
   ],
   "about": "Invictus Strategic Solutions is a veteran-owned UK training and consultancy company. Its instructors come from specialist military, law enforcement, security and frontline pre-hospital emergency care backgrounds.\n\nIt runs Qualsafe FREC 3 and FREC 3 requalification courses near Bicester, a residential HEAT course at the Fire Service College, and bespoke HEAT for organisations on request. It works with people and teams in the security, humanitarian, international travel and high-risk sectors.",
   "logo": "/logos/invictus.jpg"
+ },
+ {
+  "id": "ebinger",
+  "name": "Ebinger",
+  "aliases": [
+   "EBINGER Prüf- und Ortungstechnik GmbH",
+   "EBINGER",
+   "Ebinger Prüf- und Ortungstechnik",
+   "Ebinger GmbH"
+  ],
+  "partner": true,
+  "featured_until": "2027-02-15",
+  "joined": "2026-12-01",
+  "tagline": "German maker of metal detectors and search systems for mine action, EOD and battle area clearance, on land and under water",
+  "website": "https://ebingergroup.de/en/",
+  "products_url": "https://ebingergroup.de/en/products/humanitarian-mine-clearance/",
+  "products_label": "See their detectors",
+  "based": "Cologne, Germany",
+  "works_in": "Worldwide",
+  "sectors": [
+   "Mine action",
+   "EOD and battle area clearance",
+   "Underwater search",
+   "Law enforcement and security"
+  ],
+  "about": "EBINGER Prüf- und Ortungstechnik GmbH is one of the world's leading makers of detection equipment for explosive ordnance clearance. For almost 50 years it has designed and built active and passive search and location systems in Cologne, Germany.\n\nIts range covers hand-held mine detectors, large-loop and vehicle-mounted systems such as VEMOS, magnetometers such as MAGNEX, underwater detectors such as UWEX and UPEX, and kit for police and security search. Deminers, EOD teams and BAC operators use Ebinger detectors every day all over the world.",
+  "logo": "/logos/ebinger.png"
  }
 ]
