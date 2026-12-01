@@ -10,40 +10,6 @@ X-WR-CALDESC:Course start dates and job closing dates from hostileenvironme
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:job-drc-hma-project-manager-damascus@hostileenvironmentjobs.com
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Job closes: Humanitarian Mine Action Project Manager (Programme Man
- ager) (Danish Refugee Council (DRC))
-LOCATION:Al-Kiswah / Damascus\, Syria (with field travel)
-DESCRIPTION:Danish Refugee Council (DRC)\, Al-Kiswah / Damascus\, Syria (wi
- th field travel)\nHelp manage and grow DRC's Syria mine action programme\,
-  leading donor reporting\, proposals\, budgets and grant compliance.\n\nDe
- tails and how to apply: https://hostileenvironmentjobs.com/jobs/drc-hma-pr
- oject-manager-damascus/
-URL:https://hostileenvironmentjobs.com/jobs/drc-hma-project-manager-damascu
- s/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-nts-eore-manager-rural-damascus@hostileenvironmentjobs.com
-DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Job closes: National Non-Technical Survey / Explosive Ordnance Risk
-  Education Manager (Danish Refugee Council (DRC))
-LOCATION:Rural Damascus\, Syria
-DESCRIPTION:Danish Refugee Council (DRC)\, Rural Damascus\, Syria\nLead DRC
- 's non-technical survey\, community liaison and risk education teams in Sy
- ria\, including quality management and SOPs.\n\nDetails and how to apply: 
- https://hostileenvironmentjobs.com/jobs/drc-nts-eore-manager-rural-damascu
- s/
-URL:https://hostileenvironmentjobs.com/jobs/drc-nts-eore-manager-rural-dama
- scus/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:job-drc-security-access-officer-maracaibo@hostileenvironmentjobs.com
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261202
