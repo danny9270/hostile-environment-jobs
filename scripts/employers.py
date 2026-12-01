@@ -140,7 +140,8 @@ def profile_page(x, jobs, page, e, closing_text, site, courses=()):
   <div class="who">{e(j['location'])} · {closing_text(j)}</div>
 </article>""" for j in jobs) or "<p>No open jobs right now. Check back soon, or join the Facebook group for new posts.</p>"
     links = "".join(f'<a class="btn{" primary" if i == 0 else ""}" href="{e(u)}" target="_blank" rel="noopener">{t}</a>'
-                    for i, (t, u) in enumerate([("Careers page", x.get("careers_url")), ("Website", x.get("website"))]) if u)
+                    for i, (t, u) in enumerate([(x.get("products_label") or "Products", x.get("products_url")),
+                                                ("Careers page", x.get("careers_url")), ("Website", x.get("website"))]) if u)
     body = f"""<a class="back" href="/employers/">&larr; Featured employers</a>
 <article class="detail profile">
   <div class="profile-head">{logo}<div><span class="tag featured-tag">{employer_tag(x)}</span><h1>{e(x['name'])}</h1>
@@ -233,8 +234,12 @@ def partner_card(x, courses, e, n_courses=3):
                    f'{f"<span class=price>{e(c.get("price"))}</span>" if c.get("price") else ""}</li>' for c in upcoming[:n_courses])
     more = f'<p class="pmore">+{len(upcoming) - n_courses} more date{"s" if len(upcoming) - n_courses > 1 else ""}</p>' if len(upcoming) > n_courses else ""
     href = f"/employers/{e(x['id'])}/"
-    cta = (f'<a class="btn primary" href="{href}#book">Book with the deal</a>' if x.get("booking_email")
-           else f'<a class="btn primary" href="{href}">See their jobs</a>')
+    if x.get("booking_email"):
+        cta = f'<a class="btn primary" href="{href}#book">Book with the deal</a>'
+    elif x.get("products_url"):  # kit makers: send people to their products, not an empty jobs list
+        cta = f'<a class="btn primary" href="{e(x["products_url"])}" target="_blank" rel="noopener">{e(x.get("products_label") or "See their products")}</a>'
+    else:
+        cta = f'<a class="btn primary" href="{href}">See their jobs</a>'
     return f"""<article class="pcard">
   <a class="pbanner{' photo' if photo else ''}" href="{href}"{photo}>{logo}{partner_badge(x)}</a>
   <div class="pbody">
