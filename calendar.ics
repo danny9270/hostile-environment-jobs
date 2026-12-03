@@ -10,23 +10,6 @@ X-WR-CALDESC:Course start dates and job closing dates from hostileenvironme
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:job-drc-security-access-officer-maracaibo@hostileenvironmentjobs.com
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Job closes: Humanitarian Security and Access Officer (Oficial de Se
- guridad y Acceso Humanitario) (Danish Refugee Council (DRC))
-LOCATION:Maracaibo\, Venezuela
-DESCRIPTION:Danish Refugee Council (DRC)\, Maracaibo\, Venezuela\nMonitor s
- ecurity and humanitarian access in Zulia state\, running risk assessments\
- , incident reports and liaison with local actors.\n\nDetails and how to ap
- ply: https://hostileenvironmentjobs.com/jobs/drc-security-access-officer-m
- aracaibo/
-URL:https://hostileenvironmentjobs.com/jobs/drc-security-access-officer-mar
- acaibo/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:course-csd-basic-heat-nl@hostileenvironmentjobs.com
 DTSTAMP:20261028T000000Z
 DTSTART;VALUE=DATE:20261207
@@ -90,6 +73,24 @@ DESCRIPTION:Danish Refugee Council (DRC)\, Deir Ezzor\, Syria\nDeliver risk
  obs.com/jobs/drc-nts-eore-team-member-deir-ezzor/
 URL:https://hostileenvironmentjobs.com/jobs/drc-nts-eore-team-member-deir-e
  zzor/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:job-drc-technical-field-manager-hma-deir-ezzor@hostileenvironmentjobs.c
+ om
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Job closes: Technical Field Manager\, Humanitarian Mine Action (Dan
+ ish Refugee Council (DRC))
+LOCATION:Deir Ezzor\, Syria
+DESCRIPTION:Danish Refugee Council (DRC)\, Deir Ezzor\, Syria\nLead multi-t
+ ask clearance and EOD teams in Deir Ezzor with technical\, QA and safety r
+ esponsibility\, and help open new field bases.\n\nDetails and how to apply
+ : https://hostileenvironmentjobs.com/jobs/drc-technical-field-manager-hma-
+ deir-ezzor/
+URL:https://hostileenvironmentjobs.com/jobs/drc-technical-field-manager-hma
+ -deir-ezzor/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
