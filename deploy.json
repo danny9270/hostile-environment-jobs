@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:34:42Z",
+ "updated": "2026-12-05T13:45:18Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -1616,9 +1616,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/egypt",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-10-27",
-    "reviewed": "2026-10-27",
+    "updated": "2026-12-04",
+    "reviewed": "2026-12-04",
     "changes": [
+     {
+      "date": "2026-12-04",
+      "note": "New information about recent cases of illness affecting British nationals returning from Egypt ('Health' page)."
+     },
      {
       "date": "2026-10-27",
       "note": "Updated information about Regional tensions (see ‘Warnings and insurance’ page)"
@@ -1634,10 +1638,6 @@
      {
       "date": "2026-03-18",
       "note": "Updated information on entering Egypt from Israel (‘Entry requirements’ page)."
-     },
-     {
-      "date": "2026-03-10",
-      "note": "Updated information on visa requirements and entering Egypt from Israel. New information about entering Egypt from Jordan ('Entry requirements' page)."
      }
     ],
     "warnings": [
@@ -2049,9 +2049,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-08-10",
-    "reviewed": "2026-08-10",
+    "updated": "2026-12-04",
+    "reviewed": "2026-12-04",
     "changes": [
+     {
+      "date": "2026-12-04",
+      "note": "New information about demonstrations in Lebanon and updated information about regional tensions ('Warnings and insurance' page)"
+     },
      {
       "date": "2026-08-10",
       "note": "FCDO has changed the areas of Lebanon where it advises against all travel or all but essential travel. FCDO no longer advises against all travel or all but essential travel to some parts of Lebanon. FCDO continues to advise against all travel and all but essential travel to other areas of Lebanon."
@@ -2067,10 +2071,6 @@
      {
       "date": "2026-04-01",
       "note": "Updated information about regional escalation (‘Warnings and insurance’ page)."
-     },
-     {
-      "date": "2026-03-12",
-      "note": "Addition of information about leaving Lebanon (see ‘Leaving Lebanon’ on ‘Warnings and insurance’ page)."
      }
     ],
     "warnings": [
