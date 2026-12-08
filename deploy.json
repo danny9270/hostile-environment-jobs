@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:17:16Z",
+ "updated": "2026-12-08T15:56:04Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -2049,9 +2049,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-12-04",
-    "reviewed": "2026-12-04",
+    "updated": "2026-12-08",
+    "reviewed": "2026-12-08",
     "changes": [
+     {
+      "date": "2026-12-08",
+      "note": "New information about demonstrations in Lebanon impacting access to Beirut-Rafic Hariri International Airport ('Warnings and insurance' page)"
+     },
      {
       "date": "2026-12-04",
       "note": "New information about demonstrations in Lebanon and updated information about regional tensions ('Warnings and insurance' page)"
@@ -2067,10 +2071,6 @@
      {
       "date": "2026-04-10",
       "note": "FCDO now advises against all travel to parts of Lebanon. FCDO continues to advise against all travel and all but essential travel to other parts of Lebanon. Updated information about conflict affecting Lebanon ('Warnings and insurance' page)."
-     },
-     {
-      "date": "2026-04-01",
-      "note": "Updated information about regional escalation (‘Warnings and insurance’ page)."
      }
     ],
     "warnings": [
