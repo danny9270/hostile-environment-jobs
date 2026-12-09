@@ -23,5 +23,35 @@
   ],
   "about": "Invictus Strategic Solutions is a veteran-owned UK training and consultancy company. Its instructors come from specialist military, law enforcement, security and frontline pre-hospital emergency care backgrounds.\n\nIt runs Qualsafe FREC 3 and FREC 3 requalification courses near Bicester, a residential HEAT course at the Fire Service College, and bespoke HEAT for organisations on request. It works with people and teams in the security, humanitarian, international travel and high-risk sectors.",
   "logo": "/logos/invictus.jpg"
+ },
+ {
+  "id": "pcm-mat-kosovo",
+  "name": "Praedium Consulting Malta (PCM) and MAT Kosovo",
+  "aliases": [
+   "Praedium Consulting Malta (MAT Kosovo EOD School)",
+   "Praedium Consulting Malta",
+   "PCM",
+   "MAT Kosovo",
+   "MAT Kosovo EOD School",
+   "Praedium Consulting Malta Ltd"
+  ],
+  "partner": true,
+  "featured_until": "2027-12-31",
+  "joined": "2026-12-09",
+  "tagline": "IMAS EOD and IEDD training at the MAT Kosovo training centre, with live demolitions and externally accredited courses",
+  "booking_email": "inquiries@pcm-erw.com",
+  "website": "https://www.pcm-erw.com/",
+  "products_url": "https://www.pcm-erw.com/course-dates-pre-registration/",
+  "products_label": "See course dates",
+  "based": "Malta, with the MAT Kosovo training centre in Peja, Kosovo",
+  "works_in": "Worldwide, plus training cadres deployed to client sites",
+  "sectors": [
+   "EOD and IEDD training",
+   "Mine action",
+   "ERW risk mitigation",
+   "Counter-UAS EOD"
+  ],
+  "about": "Praedium Consulting Malta (PCM) is a specialist explosive remnants of war (ERW) risk management company. Together with MAT Kosovo, it runs IMAS-certified EOD training at the MAT Kosovo training centre, from the entry-level Field Operator course (IMAS EOD Level 1 and 2) up to Level 3, Level 3+ and the new Level 5 Diploma in CMD.\n\nCourses are fully inclusive and taught in English, with live demolitions and high and low order attacks on live targets. PCM also deploys training cadres to client sites, and MAT Kosovo has a long track record in humanitarian mine action, EOD and IED clearance, with research and trials support for new equipment.",
+  "logo": "/logos/pcm-mat-kosovo.png"
  }
 ]
