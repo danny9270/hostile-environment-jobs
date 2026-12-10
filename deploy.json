@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:26:21Z",
+ "updated": "2026-12-10T20:13:10Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -2890,9 +2890,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/yemen",
     "level": 4,
     "alert": "FCDO advises against all travel to the whole country",
-    "updated": "2026-11-18",
-    "reviewed": "2026-11-18",
+    "updated": "2026-12-10",
+    "reviewed": "2026-12-10",
     "changes": [
+     {
+      "date": "2026-12-10",
+      "note": "New language to clarify that FCDO advice against all travel to Yemen includes Socotra Island (‘Warnings and insurance’ and 'Safety and security' pages)."
+     },
      {
       "date": "2026-11-18",
       "note": "Updated information about regional tensions (See ‘Warnings and insurance’ page)."
@@ -2908,17 +2912,13 @@
      {
       "date": "2026-07-22",
       "note": "Updated information about regional tensions following recent strikes and retaliatory attacks by Iran ('Warnings and insurance' page)."
-     },
-     {
-      "date": "2026-06-18",
-      "note": "Updated information about regional tensions and conflict affecting Yemen (‘Warnings and insurance’ page)."
      }
     ],
     "warnings": [
-     "FCDO advises against all travel to the whole of the Yemen due to the unpredictable security conditions.",
+     "FCDO advises against all travel to the whole of the Yemen, including Socotra Island due to the unpredictable security conditions.",
      "If you’re in Yemen, you should leave immediately.",
      "See Safety and security for more information.",
-     "Support for British people is severely limited in Yemen. British Embassy services in Sana’a are suspended, and all diplomatic and consular staff have been withdrawn."
+     "Support for British people is severely limited in Yemen, including Socotra Island. British Embassy services in Sana’a are suspended, and all diplomatic and consular staff have been withdrawn."
     ],
     "security": [
      {
@@ -2928,7 +2928,7 @@
      },
      {
       "heading": "Terrorist kidnap",
-      "text": "There is a very high and constant threat of kidnap across Yemen. Al-Qaida in the Arabian Peninsula (AQAP) propaganda has called for continued kidnapping of westerners. However, armed tribes and criminal groups have also carried out kidnaps in the past. There is a high risk that such groups would sell any hostages on to AQAP, who have murdered a number of hostages.",
+      "text": "There is a very high and constant threat of kidnap across Yemen, including Socotra Island. Al-Qaida in the Arabian Peninsula (AQAP) propaganda has called for continued kidnapping of westerners. However, armed tribes and criminal groups have also carried out kidnaps in the past. There is a high risk that such groups would sell any hostages on to AQAP, who have murdered a number of hostages.",
       "url": "https://www.gov.uk/foreign-travel-advice/yemen/safety-and-security"
      },
      {
