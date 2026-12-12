@@ -23,5 +23,28 @@
   ],
   "about": "Invictus Strategic Solutions is a veteran-owned UK training and consultancy company. Its instructors come from specialist military, law enforcement, security and frontline pre-hospital emergency care backgrounds.\n\nIt runs Qualsafe FREC 3 and FREC 3 requalification courses near Bicester, a residential HEAT course at the Fire Service College, and bespoke HEAT for organisations on request. It works with people and teams in the security, humanitarian, international travel and high-risk sectors.",
   "logo": "/logos/invictus.jpg"
+ },
+ {
+  "id": "groundsitrep",
+  "name": "Groundsitrep",
+  "aliases": [
+   "Groundsitrep HQ"
+  ],
+  "service": true,
+  "joined": "2026-12-12",
+  "tagline": "Security incidents near your teams across the Middle East and North Africa, checked before they move",
+  "offer": "Free 30-day trial for your organisation. Mention Hostile Environment Jobs when you ask.",
+  "website": "https://groundsitrep.com/",
+  "cta_label": "Get a free trial",
+  "based": "Online",
+  "works_in": "Middle East and North Africa",
+  "sectors": [
+   "Security intelligence",
+   "Incident mapping",
+   "CASEVAC planning",
+   "NGO safety and security"
+  ],
+  "about": "Groundsitrep puts open-source security incidents across the Middle East and North Africa on one map and checks them against your own sites and routes. Field teams get alerts for serious incidents near their sites, a 07:00 morning brief, and CASEVAC plans with road routes to the nearest capable hospitals, rechecked every day.\n\nIt is built for NGO, mine action and security managers running teams in Syria, Iraq, Yemen, Lebanon, Libya, Palestine and Sudan. Ask for a free trial at info@groundsitrep.com.",
+  "logo": "/logos/groundsitrep.png"
  }
 ]
