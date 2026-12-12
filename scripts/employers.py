@@ -6,6 +6,9 @@ A profile's "offer" is a deal for our users (shown on its page, its jobs and cou
 "booking_email" turns on a "Request a booking" form for its courses, copied to contact@ so we see every booking.
 An employer with "partner": true is a founding partner: the featured employer plan given free until its
 "featured_until" date, shown with a "Founding partner" badge and named on the Advertise page.
+A profile with "service": true is a partner that sells a product or service rather than hiring (a tool, an insurer):
+its page drops the jobs list and reviews link, its card links to its website ("cta_label" names the button), and it
+stays off the Featured employers list.
 A partner (founding partner, or any profile with an offer) whose "joined" date is in the last NEW_DAYS days
 shows in the "New partners" strip on the home page, and in the first Sitrep after it joined.
 """
@@ -125,7 +128,12 @@ if (want && [...sel.options].some(o => o.value === want)) sel.value = want;
 
 
 def employer_tag(x):
-    return "Founding partner" if x.get("partner") else "Featured employer"
+    return "Founding partner" if x.get("partner") else "Partner" if is_service(x) else "Featured employer"
+
+
+def is_service(x):
+    """A partner that sells a product or service rather than hiring."""
+    return bool(x.get("service"))
 
 
 def profile_page(x, jobs, page, e, closing_text, site, courses=()):
@@ -139,9 +147,15 @@ def profile_page(x, jobs, page, e, closing_text, site, courses=()):
   <h3><a href="/jobs/{e(j['id'])}/">{e(j['title'])}</a></h3>
   <div class="who">{e(j['location'])} · {closing_text(j)}</div>
 </article>""" for j in jobs) or "<p>No open jobs right now. Check back soon, or join the Facebook group for new posts.</p>"
-    links = "".join(f'<a class="btn{" primary" if i == 0 else ""}" href="{e(u)}" target="_blank" rel="noopener">{t}</a>'
-                    for i, (t, u) in enumerate([("Careers page", x.get("careers_url")), ("Website", x.get("website"))]) if u)
-    body = f"""<a class="back" href="/employers/">&larr; Featured employers</a>
+    service = is_service(x)
+    buttons = [(x.get("cta_label") or "Visit website", x.get("website"))] if service else [("Careers page", x.get("careers_url")), ("Website", x.get("website"))]
+    links = "".join(f'<a class="btn{" primary" if i == 0 else ""}" href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>'
+                    for i, (t, u) in enumerate(buttons) if u)
+    reviews = "" if service else (f'<p class="who" style="margin-top:16px"><a href="/companies/?company={urllib.parse.quote(x["name"])}">'
+                                  f"Reviews from people who've worked for {e(x['name'])}</a></p>")
+    jobs_part = "" if service else f"<h2>Open jobs at {e(x['name'])}</h2>\n{cards}"
+    back = '<a class="back" href="/deals/">&larr; Partner deals</a>' if service else '<a class="back" href="/employers/">&larr; Featured employers</a>'
+    body = f"""{back}
 <article class="detail profile">
   <div class="profile-head">{logo}<div><span class="tag featured-tag">{employer_tag(x)}</span><h1>{e(x['name'])}</h1>
     {f'<div class="who">{e(x["tagline"])}</div>' if x.get("tagline") else ""}</div></div>
@@ -149,10 +163,9 @@ def profile_page(x, jobs, page, e, closing_text, site, courses=()):
   {about}
   {f"<dl>{dl}</dl>" if dl else ""}
   {f'<div class="actions">{links}</div>' if links else ""}
-  <p class="who" style="margin-top:16px"><a href="/companies/?company={urllib.parse.quote(x['name'])}">Reviews from people who've worked for {e(x['name'])}</a></p>
+  {reviews}
 </article>
-<h2>Open jobs at {e(x['name'])}</h2>
-{cards}
+{jobs_part}
 {course_list(x, courses, e)}
 {booking_form(x, courses, e)}"""
     org = {"@context": "https://schema.org", "@type": "Organization", "name": x["name"], "url": x.get("website"),
@@ -160,7 +173,8 @@ def profile_page(x, jobs, page, e, closing_text, site, courses=()):
            "description": x.get("tagline") or x.get("about", "")[:200]}
     ld = json.dumps({k: v for k, v in org.items() if v}, ensure_ascii=False).replace("</", "<\\/")
     desc = x.get("tagline") or f"Jobs and company profile for {x['name']} on Hostile Environment Jobs."
-    return path, page(f"{x['name']} jobs | Hostile Environment Jobs", desc, path, body, f'<script type="application/ld+json">{ld}</script>\n')
+    title = f"{x['name']}, partner of Hostile Environment Jobs" if service else f"{x['name']} jobs | Hostile Environment Jobs"
+    return path, page(title, desc, path, body, f'<script type="application/ld+json">{ld}</script>\n')
 
 
 def course_list(x, courses, e):
@@ -233,8 +247,12 @@ def partner_card(x, courses, e, n_courses=3):
                    f'{f"<span class=price>{e(c.get("price"))}</span>" if c.get("price") else ""}</li>' for c in upcoming[:n_courses])
     more = f'<p class="pmore">+{len(upcoming) - n_courses} more date{"s" if len(upcoming) - n_courses > 1 else ""}</p>' if len(upcoming) > n_courses else ""
     href = f"/employers/{e(x['id'])}/"
-    cta = (f'<a class="btn primary" href="{href}#book">Book with the deal</a>' if x.get("booking_email")
-           else f'<a class="btn primary" href="{href}">See their jobs</a>')
+    if x.get("booking_email"):
+        cta = f'<a class="btn primary" href="{href}#book">Book with the deal</a>'
+    elif is_service(x) and x.get("website"):
+        cta = f'<a class="btn primary" href="{e(x["website"])}" target="_blank" rel="noopener">{e(x.get("cta_label") or "Visit website")}</a>'
+    else:
+        cta = f'<a class="btn primary" href="{href}">See their jobs</a>'
     return f"""<article class="pcard">
   <a class="pbanner{' photo' if photo else ''}" href="{href}"{photo}>{logo}{partner_badge(x)}</a>
   <div class="pbody">
@@ -277,7 +295,7 @@ def deals_page(employers, page, e, courses=(), today=None):
 
 
 def employers_index(employers, page, e):
-    employers = sorted(employers, key=lambda x: not x.get("partner"))  # founding partners first
+    employers = sorted((x for x in employers if not is_service(x)), key=lambda x: not x.get("partner"))  # founding partners first
     cards = "\n".join(f"""<article class="detail">
   <span class="tag featured-tag">{employer_tag(x)}</span>
   <h2><a href="/employers/{e(x['id'])}/">{e(x['name'])}</a></h2>
