@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:25:03Z",
+ "updated": "2026-12-12T20:06:25Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -3115,7 +3115,7 @@
    "us": {
     "level": 3,
     "title": "Reconsider Travel",
-    "date": "2026-10-23",
+    "date": "2026-12-11",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
    },
    "reports": []
