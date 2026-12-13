@@ -10,24 +10,6 @@ X-WR-CALDESC:Course start dates and job closing dates from hostileenvironme
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:job-drc-country-safety-access-liaison-manager-syria@hostileenvironmentj
- obs.com
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Job closes: Country Safety Access and Liaison Manager (Danish Refug
- ee Council (DRC))
-LOCATION:Damascus\, Syria
-DESCRIPTION:Danish Refugee Council (DRC)\, Damascus\, Syria\nRun DRC Syria'
- s safety risk management system and access and liaison with authorities\, 
- leading a small safety and access team.\n\nDetails and how to apply: https
- ://hostileenvironmentjobs.com/jobs/drc-country-safety-access-liaison-manag
- er-syria/
-URL:https://hostileenvironmentjobs.com/jobs/drc-country-safety-access-liais
- on-manager-syria/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:job-drc-safety-assistant-radio-operator-kyiv-177308@hostileenvironmentj
  obs.com
 DTSTAMP:20261129T000000Z
