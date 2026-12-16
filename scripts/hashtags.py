@@ -13,7 +13,7 @@ The same sets are used in the daily reel captions, so Pages and reels tag the sa
 """
 import re
 
-LIMIT = {"facebook": 8, "linkedin": 8}
+LIMIT = {"facebook": 8, "linkedin": 8, "instagram": 15}
 BRAND = "#HostileEnvironmentJobs"
 FILLERS = ["#Veterans", "#ExForces", "#HostileEnvironment", "#Jobs"]
 
