@@ -9,9 +9,13 @@ import re
 import sys
 from pathlib import Path
 
+import hashtags
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://hostileenvironmentjobs.com"
 KEEP = 20
+# Dobbo, Dec 2026: no clickable links on Facebook until 1 Jan (link limit hit), so the site goes in as plain text.
+FB_LINKS_FROM = "2027-01-01"
 
 
 def read_items(path):
@@ -30,8 +34,18 @@ def item(key, network, text, day, hour=6):
             f"<description><![CDATA[{body}]]></description></item>")
 
 
+def plain_links(text):
+    """Until FB_LINKS_FROM, Facebook posts carry the site as plain text: no https:// and no tracking tags."""
+    text = re.sub(r"https?://(?:www\.)?hostileenvironmentjobs\.com([^\s?#]*)\?[^\s#]*", r"hostileenvironmentjobs.com\1", text)
+    return re.sub(r"https?://(?:www\.)?hostileenvironmentjobs\.com", "hostileenvironmentjobs.com", text)
+
+
 def write_feed(network, key, text, day=None, hour=6):
-    """key names the post (the roundup's date, or e.g. "closing-<date>"); day and hour set its publish time."""
+    """key names the post (the roundup's date, or e.g. "closing-<date>"); day and hour set its publish time.
+    Every post gets a topic-matched hashtag line (scripts/hashtags.py)."""
+    text = hashtags.add_tags(text, network)
+    if network == "facebook" and (day or key)[:10] < FB_LINKS_FROM:
+        text = plain_links(text)
     path = ROOT / "social" / f"{network}.xml"
     guid = f"hej-{network}-{key}<"
     items = [i for i in read_items(path) if guid not in i]
