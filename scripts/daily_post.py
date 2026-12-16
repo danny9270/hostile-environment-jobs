@@ -5,6 +5,8 @@ Adds the day's post to social/facebook.xml and social/linkedin.xml (Zapier posts
 The GitHub Action "Daily social post" runs it every day at 11:30 UTC, so it lands in the UK lunch break,
 after the morning new-jobs roundup. Thursday is left to the closing-soon post (scripts/closing_soon.py).
 
+Early post (--morning, 07:00 UTC): Tue and Sat a question for comments; Wed, Fri, Sun a Facebook job of the day.
+
 Rotation (by weekday):
   Mon  job spotlight        one open job, picked so it changes every week
   Tue  pay guide            one role's going rate from pay.json
@@ -192,11 +194,74 @@ def week_in_numbers(day, network):
             "Hiring for hostile environment roles? Posting a job is free.\n\n#Jobs #EOD #MineAction #Security #Hiring")
 
 
+CHRISTMAS = ("Where are you spending Christmas this year: home, or on rotation? 🎄", "Where are you spending Christmas this year: home or on rotation?")
+
+QUESTIONS = [
+    ("What's the one bit of kit you never deploy without?", "What's the one piece of kit you never deploy without?"),
+    ("Best detector you've ever worked with, and why?", "Which detector have you rated most highly in the field, and why?"),
+    ("What rotation do you prefer: 6/3, 8/4, 4/4, or something else?", "Which rotation works best for you: 6/3, 8/4, 4/4 or something else?"),
+    ("Worst camp food you've ever had? 🍲", "What's the most memorable camp food you've had on deployment?"),
+    ("What's the first thing you do when you get home from a rotation?", "What's the first thing you do when you get home from a rotation?"),
+    ("Which course actually got you your first job on the circuit?", "Which course made the biggest difference to landing your first contract?"),
+    ("Service leavers: what do you wish someone had told you before you got out?", "Veterans: what do you wish you'd known before leaving the forces?"),
+    ("Best country you've ever worked in? 🌍", "Which country has been the best place you've worked, and why?"),
+    ("What's the hardest part of the job nobody warns you about?", "What's the hardest part of hostile environment work that nobody warns you about?"),
+    ("Day rate or salary: which do you prefer and why? 💷", "Day rate or salary: which do you prefer, and why?"),
+    ("Longest journey to get to a job site? ✈️🚙", "What's the longest journey you've made to reach a job site?"),
+    ("What one qualification would you tell a new starter to get first?", "Which one qualification would you tell a new starter to get first?"),
+    ("Best piece of advice you got from an old hand?", "What's the best advice an experienced colleague ever gave you?"),
+    ("How do you stay fit on rotation? 🏋️", "How do you stay fit and well while on rotation?"),
+    ("Paperbacks, Kindle or downloaded box sets for downtime? 📚", "What gets you through the downtime on a long rotation?"),
+]
+
+
+def question_post(day, network):
+    fb, li = CHRISTMAS if (day.month, day.day) >= (12, 15) and day.day <= 27 else QUESTIONS[(day.toordinal() * 2 // 7) % len(QUESTIONS)]  # two a week, a new one each time
+    url = link("/#jobs", network, "question")
+    if network == "facebook":
+        return f"💬 {fb}\n\nTell us below 👇"
+    return (f"{li}\n\nWe'd like to hear from people working in EOD, mine action, security, maritime and HE medicine.\n\n"
+            f"Looking for your next contract? Every hostile environment job we know of, free to search: {url}\n\n#HostileEnvironment #Veterans #EOD #Security")
+
+
+def job_of_the_day(day, network):
+    """Short Facebook-only post: one open job, a different one each day."""
+    if network != "facebook":
+        return None
+    jobs = [j for j in load("jobs.json") if j.get("id") and not j.get("sample")]
+    open_jobs = sorted((j for j in jobs if not j.get("closing") or j["closing"] >= day.isoformat()), key=lambda j: j.get("posted", ""), reverse=True)
+    if not open_jobs:
+        return None
+    j = open_jobs[day.toordinal() % len(open_jobs)]
+    mark = CATEGORY_EMOJI.get(j.get("category"), "📌")
+    closes = ""
+    if j.get("closing"):
+        closes = " · closes " + datetime.date.fromisoformat(j["closing"]).strftime("%-d %b")
+    return (f"{mark} Job of the day: {j['title']}\n🏢 {j['employer']}\n📍 {j['location']}{closes}\n\n"
+            f"Details and apply 👇\n{link(f'/jobs/{j['id']}/', network, 'jotd')}")
+
+
+# Early slot (07:00 UTC): Tue and Sat a question for comments, Wed/Fri/Sun a Facebook job of the day.
+MORNING = {1: question_post, 5: question_post, 2: job_of_the_day, 4: job_of_the_day, 6: job_of_the_day}
+MORNING_HOUR = 7
+
 ROTATION = {0: job_spotlight, 1: pay_fact, 2: deploy_brief, 4: course_spotlight, 5: free_tool, 6: week_in_numbers}
 
 
 def main():
-    day = datetime.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.datetime.now(datetime.timezone.utc).date()
+    args = [a for a in sys.argv[1:] if a != "--morning"]
+    day = datetime.date.fromisoformat(args[0]) if args else datetime.datetime.now(datetime.timezone.utc).date()
+    if "--morning" in sys.argv:
+        make = MORNING.get(day.weekday())
+        if not make:
+            print("No early post today.")
+            return
+        for network in ("facebook", "linkedin"):
+            text = make(day, network)
+            if text:
+                social_feed.write_feed(network, f"early-{day.isoformat()}", text, day.isoformat(), hour=MORNING_HOUR)
+                print(f"---- {network} ----\n{text}")
+        return
     make = ROTATION.get(day.weekday())
     if not make:
         print("Thursday: the closing-soon post covers today.")

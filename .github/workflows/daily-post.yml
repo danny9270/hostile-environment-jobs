@@ -1,11 +1,13 @@
 # Every day except Thursday, adds one evergreen post (job spotlight, pay guide, deployment brief, course,
 # free tool, or the week in numbers) to social/facebook.xml and social/linkedin.xml, built from the site's data.
 # Zapier's RSS zaps ("HE Jobs → Facebook Page" and "HE Jobs → LinkedIn Page") then post it to both Pages.
+# At 07:00 UTC it also adds a question post (Tue, Sat) and a Facebook job of the day (Wed, Fri, Sun).
 # Thursday is left to the "Closing soon post" workflow. Run it by hand from the Actions tab if needed.
 name: Daily social post
 on:
   schedule:
     - cron: "30 11 * * *"
+    - cron: "0 7 * * *"   # early slot: question posts and Facebook job of the day
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/daily_post.py
+      - run: python3 scripts/daily_post.py ${{ github.event.schedule == '0 7 * * *' && '--morning' || '' }}
       - name: Publish the feed
         env:
           GH_TOKEN: ${{ github.token }}
