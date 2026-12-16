@@ -173,6 +173,36 @@ nav { display: flex; gap: 2px; margin-left: auto; flex-wrap: wrap; }
 nav a { text-decoration: none; color: var(--muted); padding: 6px 10px; border-radius: 6px; font-weight: 600; font-size: 15px; }
 nav a:hover { color: var(--ink); }
 nav a[aria-current="page"] { color: var(--accent-ink); background: var(--accent); }
+/* "More" holds the less-used pages so the desktop menu fits on one line. On phones its links show in the open menu. */
+.nav-more { position: relative; }
+.nav-more-btn { display: inline-flex; align-items: center; gap: 4px; background: none; border: 0; color: var(--muted); padding: 6px 10px; border-radius: 6px; font: 600 15px/1.55 var(--body); cursor: pointer; }
+.nav-more-btn:hover, .nav-more.open .nav-more-btn { color: var(--ink); }
+.nav-more:has(a[aria-current="page"]) .nav-more-btn { color: var(--accent); }
+.nav-panel { display: none; position: absolute; right: 0; top: calc(100% + 6px); min-width: 210px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 6px; box-shadow: 0 12px 30px rgba(0,0,0,.45); z-index: 6; }
+.nav-more.open .nav-panel { display: grid; }
+@media (hover: hover) and (min-width: 760px) { .nav-more:hover .nav-panel { display: grid; } .nav-more:hover::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 8px; } }
+.nav-panel a { padding: 9px 12px; }
+.nav-panel a:hover { background: var(--raised); }
+/* Phones: the links folded behind a Menu button so the sticky header stays one line (about 56px, not 230px). */
+.menu-btn { display: none; }
+@media (max-width: 759px) {
+  header.top .wrap { gap: 8px; min-height: 56px; }
+  .brand { font-size: 18px; gap: 8px; }
+  .menu-btn { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; background: none; border: 1px solid var(--line); color: var(--ink); font: 600 15px var(--body); padding: 8px 12px; border-radius: 8px; cursor: pointer; min-height: 40px; }
+  .menu-btn svg { color: var(--accent); }
+  header.top nav { display: none; }
+  header.top.menu-open nav { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; width: 100%; margin: 0 0 12px; max-height: calc(100vh - 80px); overflow-y: auto; }
+  header.top.menu-open nav a { padding: 11px 12px; background: var(--raised); color: var(--ink); font-size: 16px; }
+  header.top.menu-open nav a[aria-current="page"] { background: var(--accent); color: var(--accent-ink); }
+  header.top .nav-more, header.top .nav-panel { display: contents; }
+  header.top .nav-more-btn { display: none; }
+}
+@media (max-width: 369px) {
+  .brand { font-size: 16px; }
+  .brand svg { width: 24px; height: 24px; }
+  .menu-btn { padding: 8px 10px; }
+  .menu-word { display: none; }
+}
 
 .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(120% 90% at 85% 10%, #2b2416 0%, var(--bg) 60%); }
 .hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .55; pointer-events: none; }
@@ -232,7 +262,7 @@ nav a[aria-current="page"] { color: var(--accent-ink); background: var(--accent)
 .soon { color: var(--warn); font-weight: 600; }
 /* Closing soon: strip on the jobs page and the /closing-soon/ page */
 .closing { margin: 22px 0 6px; }
-.closing-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+.closing-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin-bottom: 10px; }
 .closing-head h2 { margin: 0; font-size: 26px; }
 .closing-head a { font: 500 14px var(--mono); color: var(--accent); white-space: nowrap; }
 .closing-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 1fr); gap: 10px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
@@ -264,7 +294,7 @@ nav a[aria-current="page"] { color: var(--accent-ink); background: var(--accent)
 form { display: grid; gap: 14px; margin-top: 18px; }
 form label { display: grid; gap: 4px; font-weight: 600; font-size: 15px; }
 form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.note { color: var(--warn); } .sent { color: var(--ok); }
+.note, .subscribe p.note { color: var(--warn); } .sent, .subscribe p.sent { color: var(--ok); }
 /* Course reviews: star summary on each course card, plus the moderated review form. */
 .stars { --p: 0%; letter-spacing: 1px; background: linear-gradient(90deg, var(--accent) var(--p), #4a5045 var(--p)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .rev { position: relative; z-index: 1; margin-top: 8px; font-size: 15px; color: var(--muted); }
@@ -380,8 +410,22 @@ footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; }
   .tools, form .row, .employers { grid-template-columns: 1fr; }
   .job { grid-template-columns: 40px minmax(0, 1fr); }
   .job .ico { width: 40px; height: 40px; grid-row: span 1; }
-  .job .side { text-align: left; grid-row: auto; grid-column: 2; }
-  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .job .side { text-align: left; grid-row: auto; grid-column: 2; white-space: normal; }
+  /* Phones: a short hero and job types as one swipeable row, so search and the first jobs come up sooner. */
+  .hero .wrap { padding-block: 26px 22px; }
+  .hero .eyebrow { margin-bottom: 10px; }
+  .hero p.lede { font-size: 17px; }
+  .lede-more { display: none; }
+  .stats { gap: 6px 22px; margin-top: 16px; }
+  .stats b { font-size: 30px; }
+  .hero .guide-link { margin-top: 12px; }
+  .tiles { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; scroll-snap-type: x proximity; margin: 18px -16px 6px; padding: 0 16px 6px; scroll-padding-inline: 16px; scrollbar-width: none; }
+  .tiles::-webkit-scrollbar { display: none; }
+  .tools { grid-template-columns: 1fr 1fr; } .tools #q { grid-column: 1 / -1; }
+  .tile { grid-template-columns: auto auto; align-items: center; gap: 2px 8px; padding: 10px 14px; scroll-snap-align: start; }
+  .tile svg { grid-row: span 2; width: 22px; height: 22px; }
+  .tile .t { font-size: 17px; white-space: nowrap; }
+  .tile .n { font-size: 12px; }
   nav { margin-left: 0; }
   .detail dl { grid-template-columns: 1fr; gap: 2px; }
   .detail dd { margin-bottom: 8px; }
@@ -397,22 +441,28 @@ footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; }
   <a class="brand" href="/#jobs" data-view="jobs">
     <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 1v7M14 20v7M1 14h7M20 14h7" stroke="currentColor" stroke-width="2.5"/><circle cx="14" cy="14" r="3" fill="currentColor"/></svg>
     Hostile Environment <span class="amp">Jobs</span></a>
-  <nav>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav" onclick="this.setAttribute('aria-expanded', this.closest('header').classList.toggle('menu-open'))"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="menu-word">Menu</span></button>
+  <nav id="site-nav" onclick="if (event.target.closest('a')) { this.closest('header').classList.remove('menu-open'); this.previousElementSibling.setAttribute('aria-expanded', 'false'); var m = this.querySelector('.nav-more'); if (m) m.classList.remove('open'); }">
     <a href="/#jobs" data-view="jobs">Jobs</a>
     <a href="/#courses" data-view="courses">Courses</a>
-    <a href="/#calendar" data-view="calendar">Calendar</a>
-    <a href="/#careers" data-view="careers">Getting in</a>
-    <a href="/guide/">How it works</a>
-    <a href="/leavers/">Service leavers</a>
     <a href="/pay/">Pay guide</a>
     <a href="/companies/">Company reviews</a>
-    <a href="/deploy/">Deployment guide</a>
-    <a href="/cv/">CV builder</a>
-    <a href="/sop/">SOP builder</a>
+    <div class="nav-more" onfocusout="if (!this.contains(event.relatedTarget)) this.classList.remove('open')">
+      <button type="button" class="nav-more-btn" aria-haspopup="true" onclick="this.setAttribute('aria-expanded', this.parentElement.classList.toggle('open'))">More<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="nav-panel">
+        <a href="/#careers" data-view="careers">Getting in</a>
+        <a href="/leavers/">Service leavers</a>
+        <a href="/deploy/">Deployment guide</a>
+        <a href="/cv/">CV builder</a>
+        <a href="/sop/">SOP builder</a>
+        <a href="/candidates/">Talent pool</a>
+        <a href="/#calendar" data-view="calendar">Calendar</a>
+        <a href="/guide/">How it works</a>
+        <a href="/#about" data-view="about">About</a>
+      </div>
+    </div>
     <a href="/app/" aria-current="page">The App</a>
-    <a href="/candidates/">Talent pool</a>
     <a href="/#post" data-view="post">Post a job</a>
-    <a href="/#about" data-view="about">About</a>
   </nav>
 </div></header>
 <main class="wrap">
@@ -420,8 +470,8 @@ footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; }
   <div data-tab="alerts">
   <p class="eyebrow" style="margin-top:32px">The H.E. Jobs app</p>
   <h1>Jobs, rotation, kit. One <span class="amp">app.</span></h1>
-  <p id="intro-web">Job alerts, rotation tracker and EOD kit list: first month free, then $10 a year. Pick the work and regions you want and your phone gets a notification within a few hours of a matching job or course going up, wherever you are. No laptop needed and no app store: it installs from this page. The rotation tracker is free.</p>
-  <p id="intro-native" hidden>Pick the work and regions you want and your phone gets a notification within a few hours of a matching job or course going up, wherever you are. The rotation tracker is free; alerts and the full kit list come with a yearly subscription.</p>
+  <p id="intro-web">Job alerts, rotation tracker and EOD kit list: first month free, then $10 a year. Pick the work and regions you want and your phone gets a notification within a few hours of a matching job or course going up, wherever you are, or an email if you'd rather. No laptop needed and no app store: it installs from this page. The rotation tracker is free.</p>
+  <p id="intro-native" hidden>Pick the work and regions you want and your phone gets a notification within a few hours of a matching job or course going up, wherever you are, or an email if you'd rather. The rotation tracker is free; alerts and the full kit list come with a yearly subscription.</p>
   <div class="row-btns" id="stores" hidden></div>
   </div>
 
@@ -478,7 +528,7 @@ footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; }
     <p class="sub" id="referred" hidden>A mate sent you here. When you sign up, it counts towards their free year.</p>
     <div class="price" id="price">$10<small>a year</small></div>
     <ul class="perks">
-      <li>Alerts for new jobs and courses that match what you picked</li>
+      <li>Alerts for new jobs and courses that match what you picked, as phone notifications, emails or both</li>
       <li>Change what you get any time</li>
       <li>Use it on up to 5 phones</li>
       <li id="kit-perk">The full EOD team kit list: every item, quantities and where to buy, plus a printable checklist</li>
@@ -513,6 +563,15 @@ footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; }
       <div class="row-btns"><button class="btn" type="button" id="delete">Delete my account</button></div>
       <p class="msg" id="delete-msg"></p>
     </details>
+  </div>
+
+  <div class="panel" id="email" data-tab="alerts account" hidden>
+    <h2>Email alerts</h2>
+    <p class="sub">Get matching jobs by email as well as, or instead of, phone notifications. Same job types and regions you picked under Alerts, in one email when new matches go up. Included in your subscription.</p>
+    <p class="status" id="email-status"></p>
+    <form class="restore" id="email-form" onsubmit="return false"><input id="email-addr" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" aria-label="Email address" style="text-transform:none;font-family:inherit"><button class="btn primary" type="button" id="email-on">Email me</button></form>
+    <div class="row-btns"><button class="btn" type="button" id="email-off" hidden>Stop email alerts</button></div>
+    <p class="msg" id="email-msg"></p>
   </div>
 
   <div class="panel" id="refer" data-tab="account" hidden>
@@ -868,15 +927,18 @@ async function draw() {
     $("price").innerHTML = "Free<small>while we test it</small>";
     $("renew-perk").textContent = "Free during testing";
   }
-  const needsHome = ios && !standalone;
-  $("pay").disabled = needsHome;
-  $("pay-msg").textContent = needsHome ? "Add the app to your home screen first (see above), then open it from there." : (!pushable ? "This browser can't show notifications. Try Chrome on Android or Safari on iPhone." : "");
+  // On an iPhone, notifications only work from the home screen app, but email alerts work from here too.
+  const needsHome = ios && !standalone, emailOk = Boolean(config?.email);
+  $("pay").disabled = needsHome && !emailOk;
+  $("pay-msg").textContent = needsHome ? (emailOk ? "For phone notifications, add the app to your home screen first (see above) and sign up from there. Only want email alerts? You can sign up here." : "Add the app to your home screen first (see above), then open it from there.")
+    : (!pushable ? (emailOk ? "This browser can't show notifications, but you can still get alerts by email." : "This browser can't show notifications. Try Chrome on Android or Safari on iPhone.") : "");
   $("buy").hidden = Boolean(acct?.active);
   $("referred").hidden = Boolean(acct) || !store.get("hej-ref") || Boolean(native);
   drawRefer();
   drawKit();
   drawCerts();
   drawMatches();
+  drawEmail();
   $("save-row").hidden = !acct;
   $("account").hidden = !acct;
   $("notify").hidden = true;
@@ -892,10 +954,34 @@ async function draw() {
   $("notify").hidden = !acct.active || Boolean(sub) || !pushable;
   if (acct.active && !$("notify").hidden && needsHome) {
     $("enable").disabled = true;
-    $("notify-msg").textContent = "Add the app to your home screen first, open it from there and enter your code under 'Already paid?'.";
-    $("buy").hidden = false;
+    $("notify-msg").textContent = "For phone notifications, add the app to your home screen, open it from there and enter your code (under Account here) in 'Already paid?'." + (acct.email_alerts?.ready ? " Or just turn on email alerts below." : "");
+    $("buy").hidden = Boolean(acct.email_alerts?.ready);
   }
 }
+
+function drawEmail() {
+  const e = acct?.email_alerts;
+  $("email").hidden = !acct?.active || !e?.ready;
+  if ($("email").hidden) return;
+  if (document.activeElement !== $("email-addr") && !$("email-addr").value) $("email-addr").value = e.address || "";
+  $("email-status").innerHTML = e.on && e.confirmed ? `Email alerts: <b>on</b>, to ${esc(e.address)}`
+    : e.on ? `Email alerts: <b class="off">waiting for you to confirm</b>. We sent a link to ${esc(e.address)}. Check your junk folder if it isn't there.`
+    : `Email alerts: <b class="off">off</b>`;
+  $("email-on").textContent = e.on ? "Change address" : "Email me";
+  $("email-off").hidden = !e.on;
+}
+async function setEmail(on) {
+  $("email-msg").textContent = "One moment…";
+  try {
+    acct = await api("/api/account", { method: "PUT", body: { code: acct.code, email_alerts: { on, address: $("email-addr").value.trim() } } });
+    const e = acct.email_alerts;
+    $("email-msg").textContent = !on ? "Email alerts are off." : e.confirmed ? "Done. Matching jobs will be emailed to you as they go up." : "Nearly there. Tap the link in the email we've just sent you.";
+    drawEmail();
+  } catch (err) { $("email-msg").textContent = err.message; }
+}
+$("email-on").onclick = () => setEmail(true);
+$("email-off").onclick = () => setEmail(false);
+$("email-addr").onkeydown = ev => { if (ev.key === "Enter") setEmail(true); };
 
 const referUrl = () => `${location.origin}/app/?ref=${acct.ref}`;
 const REFER_TEXT = "Job alerts for EOD, mine action, security and HE medic work, straight to your phone:";
@@ -1249,7 +1335,7 @@ native?.widget?.(rota);
 
 // Tabs. The hash says which one is showing (#rota, #alerts, #jobs, #kit, #account); older links like #buy still land in the right place.
 const TABS = ["rota", "certs", "alerts", "jobs", "kit", "account"];
-const INSIDE = { buy: "alerts", prefs: "alerts", install: "alerts", matches: "jobs", saved: "jobs", refer: "account", tracker: "rota" };
+const INSIDE = { buy: "alerts", prefs: "alerts", email: "account", install: "alerts", matches: "jobs", saved: "jobs", refer: "account", tracker: "rota" };
 const appEl = document.querySelector(".app");
 function showTab(t, spot) {
   appEl.dataset.on = t;

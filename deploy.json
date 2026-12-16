@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22T12:52:05Z",
+ "updated": "2026-12-16T00:45:21Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -154,9 +154,17 @@
     "url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-10-30",
-    "reviewed": "2026-10-30",
+    "updated": "2026-11-30",
+    "reviewed": "2026-11-30",
     "changes": [
+     {
+      "date": "2026-11-30",
+      "note": "FCDO now advises against all travel to within 10km of the border with Kenya, including Moyale town, and advises against all but essential travel to all of Borena. FCDO continues to advise against all travel and all but essential travel to other parts of Ethiopia (‘Warnings and insurance’ and…"
+     },
+     {
+      "date": "2026-11-23",
+      "note": "FCDO now advises against all but essential travel to East Borena and Arsi in Oromia Region. FCDO continues to advise against all travel and all but essential travel to other parts of Ethiopia (‘Warnings and insurance’ and ‘Regional risks’ pages)."
+     },
      {
       "date": "2026-10-30",
       "note": "Update on areas that the FCDO advise against all travel to within 10km of the border with Kenya (Warnings and Insurance page)"
@@ -168,14 +176,6 @@
      {
       "date": "2026-10-21",
       "note": "New information about conflict within northern Ethiopia, including the Tigray region (‘Warnings and insurance’ and ‘Regional risks’ pages)."
-     },
-     {
-      "date": "2026-10-16",
-      "note": "New information about fighting in the Tigray region and updated information about travel from the airport and around Addis Ababa (‘Warnings and insurance’, ‘Safety and security’ and ‘Regional risks’ pages)."
-     },
-     {
-      "date": "2026-10-07",
-      "note": "Updated information about conflict and violence (‘Safety and security’ page)."
      }
     ],
     "warnings": [
@@ -410,7 +410,7 @@
    "us": {
     "level": 2,
     "title": "Exercise Increased Caution",
-    "date": "2023-07-31",
+    "date": "2026-12-01",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.eri.html"
    },
    "reports": []
@@ -531,7 +531,7 @@
    "us": {
     "level": 2,
     "title": "Exercise Increased Caution",
-    "date": "2025-03-06",
+    "date": "2026-12-01",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html"
    },
    "reports": []
@@ -1616,9 +1616,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/egypt",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-10-27",
-    "reviewed": "2026-10-27",
+    "updated": "2026-12-04",
+    "reviewed": "2026-12-04",
     "changes": [
+     {
+      "date": "2026-12-04",
+      "note": "New information about recent cases of illness affecting British nationals returning from Egypt ('Health' page)."
+     },
      {
       "date": "2026-10-27",
       "note": "Updated information about Regional tensions (see ‘Warnings and insurance’ page)"
@@ -1634,10 +1638,6 @@
      {
       "date": "2026-03-18",
       "note": "Updated information on entering Egypt from Israel (‘Entry requirements’ page)."
-     },
-     {
-      "date": "2026-03-10",
-      "note": "Updated information on visa requirements and entering Egypt from Israel. New information about entering Egypt from Jordan ('Entry requirements' page)."
      }
     ],
     "warnings": [
@@ -1733,7 +1733,7 @@
    "us": {
     "level": 2,
     "title": "Exercise Increased Caution",
-    "date": "2025-07-15",
+    "date": "2026-11-24",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html"
    },
    "reports": []
@@ -1755,9 +1755,17 @@
     "url": "https://www.gov.uk/foreign-travel-advice/israel",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-11-18",
-    "reviewed": "2026-11-18",
+    "updated": "2026-12-01",
+    "reviewed": "2026-12-01",
     "changes": [
+     {
+      "date": "2026-12-01",
+      "note": "Updated information about location of recent violent incidents (‘Regional risks’ page)."
+     },
+     {
+      "date": "2026-11-30",
+      "note": "Updated information about location of recent violent incidents (‘Regional risks’ page)."
+     },
      {
       "date": "2026-11-18",
       "note": "Updated information about regional tensions (‘Warnings and insurance’ page)."
@@ -1769,14 +1777,6 @@
      {
       "date": "2026-07-22",
       "note": "Updated information about regional tensions, including information about recent strikes and retaliatory attacks by Iran ('Warnings insurance') page."
-     },
-     {
-      "date": "2026-06-18",
-      "note": "Updated information about regional tensions and conflict affecting Israel (‘Warnings and insurance’ page)."
-     },
-     {
-      "date": "2026-06-08",
-      "note": "Updated information about regional escalation following Iranian missile strikes ('Warnings and insurance’ page)."
      }
     ],
     "warnings": [
@@ -1902,9 +1902,17 @@
     "url": "https://www.gov.uk/foreign-travel-advice/palestine",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-11-18",
-    "reviewed": "2026-11-18",
+    "updated": "2026-12-01",
+    "reviewed": "2026-12-01",
     "changes": [
+     {
+      "date": "2026-12-01",
+      "note": "Updated information about location of recent violent incidents (‘Regional risks’ page)."
+     },
+     {
+      "date": "2026-11-30",
+      "note": "Updated information about location of recent violent incidents (‘Regional risks’ page)."
+     },
      {
       "date": "2026-11-18",
       "note": "Updated information about regional tensions (‘Warnings and insurance’ page)."
@@ -1916,14 +1924,6 @@
      {
       "date": "2026-07-22",
       "note": "Updated information about regional tensions, including information about recent strikes and retaliatory attacks by Iran ('Warnings insurance') page."
-     },
-     {
-      "date": "2026-06-18",
-      "note": "Updated information about regional tensions and conflict affecting Palestine (‘Warnings and insurance’ page)."
-     },
-     {
-      "date": "2026-06-08",
-      "note": "Updated information about regional escalation following Iranian missile strikes ('Warnings and insurance’ page)."
      }
     ],
     "warnings": [
@@ -2049,9 +2049,21 @@
     "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-08-10",
-    "reviewed": "2026-08-10",
+    "updated": "2026-12-15",
+    "reviewed": "2026-12-15",
     "changes": [
+     {
+      "date": "2026-12-15",
+      "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra’a, Zekak al Blat, Jnah, Bir Hassan and areas of route 51. Additional information about ongoing Hizballah protests…"
+     },
+     {
+      "date": "2026-12-08",
+      "note": "New information about demonstrations in Lebanon impacting access to Beirut-Rafic Hariri International Airport ('Warnings and insurance' page)"
+     },
+     {
+      "date": "2026-12-04",
+      "note": "New information about demonstrations in Lebanon and updated information about regional tensions ('Warnings and insurance' page)"
+     },
      {
       "date": "2026-08-10",
       "note": "FCDO has changed the areas of Lebanon where it advises against all travel or all but essential travel. FCDO no longer advises against all travel or all but essential travel to some parts of Lebanon. FCDO continues to advise against all travel and all but essential travel to other areas of Lebanon."
@@ -2059,23 +2071,11 @@
      {
       "date": "2026-05-21",
       "note": "Updated information about regional tensions and conflict affecting Lebanon (‘Warnings and insurance’ page)."
-     },
-     {
-      "date": "2026-04-10",
-      "note": "FCDO now advises against all travel to parts of Lebanon. FCDO continues to advise against all travel and all but essential travel to other parts of Lebanon. Updated information about conflict affecting Lebanon ('Warnings and insurance' page)."
-     },
-     {
-      "date": "2026-04-01",
-      "note": "Updated information about regional escalation (‘Warnings and insurance’ page)."
-     },
-     {
-      "date": "2026-03-12",
-      "note": "Addition of information about leaving Lebanon (see ‘Leaving Lebanon’ on ‘Warnings and insurance’ page)."
      }
     ],
     "warnings": [
      "FCDO advises against all travel to the following areas of Beirut and its southern suburbs, excluding Route 51 from central Beirut to Rafic Hariri International Airport:",
-     "Tariq el Jdideh and the area east of Tariq el Jdideh, south of Jalloul Street, west of Hourch and the war cemetery (not including the war cemetery), and south of the Soulieman Bastani",
+     "the area of Tariq el Jdideh south of Soleiman Boustani and Jalloul Street, west of Horsh park and the war cemetery and east of Route 51",
      "Ghobeiry and the area north of Ghobeiry but south of Yarmouk street, the war cemetery and Horsh park (not including Horsh park and the cemetery and Yarmouk street)",
      "Chiyah (south and west of the Rizkallah Semaan road)"
     ],
@@ -2746,9 +2746,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-11-18",
-    "reviewed": "2026-11-18",
+    "updated": "2026-12-15",
+    "reviewed": "2026-12-15",
     "changes": [
+     {
+      "date": "2026-12-15",
+      "note": "Updated information about regional tensions (‘Warnings and insurance’ page)"
+     },
      {
       "date": "2026-11-18",
       "note": "Updated information about regional tensions (See ‘Warnings and insurance’ page)."
@@ -2764,10 +2768,6 @@
      {
       "date": "2026-10-17",
       "note": "Updates to the safety and security section to reflect latest regional tensions ('Safety and security' page)."
-     },
-     {
-      "date": "2026-10-16",
-      "note": "FCDO now advises against all but essential travel to Saudi Arabia. FCDO continues to advise against all travel to within 10km of the border with Yemen (‘Warnings and insurance’ page and ‘Regional risks’ page)."
      }
     ],
     "warnings": [
@@ -2890,9 +2890,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/yemen",
     "level": 4,
     "alert": "FCDO advises against all travel to the whole country",
-    "updated": "2026-11-18",
-    "reviewed": "2026-11-18",
+    "updated": "2026-12-10",
+    "reviewed": "2026-12-10",
     "changes": [
+     {
+      "date": "2026-12-10",
+      "note": "New language to clarify that FCDO advice against all travel to Yemen includes Socotra Island (‘Warnings and insurance’ and 'Safety and security' pages)."
+     },
      {
       "date": "2026-11-18",
       "note": "Updated information about regional tensions (See ‘Warnings and insurance’ page)."
@@ -2908,17 +2912,13 @@
      {
       "date": "2026-07-22",
       "note": "Updated information about regional tensions following recent strikes and retaliatory attacks by Iran ('Warnings and insurance' page)."
-     },
-     {
-      "date": "2026-06-18",
-      "note": "Updated information about regional tensions and conflict affecting Yemen (‘Warnings and insurance’ page)."
      }
     ],
     "warnings": [
-     "FCDO advises against all travel to the whole of the Yemen due to the unpredictable security conditions.",
+     "FCDO advises against all travel to the whole of the Yemen, including Socotra Island due to the unpredictable security conditions.",
      "If you’re in Yemen, you should leave immediately.",
      "See Safety and security for more information.",
-     "Support for British people is severely limited in Yemen. British Embassy services in Sana’a are suspended, and all diplomatic and consular staff have been withdrawn."
+     "Support for British people is severely limited in Yemen, including Socotra Island. British Embassy services in Sana’a are suspended, and all diplomatic and consular staff have been withdrawn."
     ],
     "security": [
      {
@@ -2928,7 +2928,7 @@
      },
      {
       "heading": "Terrorist kidnap",
-      "text": "There is a very high and constant threat of kidnap across Yemen. Al-Qaida in the Arabian Peninsula (AQAP) propaganda has called for continued kidnapping of westerners. However, armed tribes and criminal groups have also carried out kidnaps in the past. There is a high risk that such groups would sell any hostages on to AQAP, who have murdered a number of hostages.",
+      "text": "There is a very high and constant threat of kidnap across Yemen, including Socotra Island. Al-Qaida in the Arabian Peninsula (AQAP) propaganda has called for continued kidnapping of westerners. However, armed tribes and criminal groups have also carried out kidnaps in the past. There is a high risk that such groups would sell any hostages on to AQAP, who have murdered a number of hostages.",
       "url": "https://www.gov.uk/foreign-travel-advice/yemen/safety-and-security"
      },
      {
@@ -3115,7 +3115,7 @@
    "us": {
     "level": 3,
     "title": "Reconsider Travel",
-    "date": "2026-10-23",
+    "date": "2026-12-11",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
    },
    "reports": []

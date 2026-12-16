@@ -10,155 +10,20 @@ X-WR-CALDESC:Course start dates and job closing dates from hostileenvironme
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:job-drc-hma-translator-kyiv@hostileenvironmentjobs.com
-DTSTAMP:20261111T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:Job closes: Translator (Humanitarian Mine Action Officer) (Danish R
- efugee Council (DRC))
-LOCATION:Kyiv\, Ukraine
-DESCRIPTION:Danish Refugee Council (DRC)\, Kyiv\, Ukraine\nInterpret and tr
- anslate for DRC's international mine action team\, including technical SOP
- s and training materials.\n\nDetails and how to apply: https://hostileenvi
- ronmentjobs.com/jobs/drc-hma-translator-kyiv/
-URL:https://hostileenvironmentjobs.com/jobs/drc-hma-translator-kyiv/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:course-gra-heat-nov-2026@hostileenvironmentjobs.com
-DTSTAMP:20261028T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:Course starts: HEAT Training (Near Deventer\, Netherlands)
-LOCATION:Near Deventer\, Netherlands
-DESCRIPTION:Global Risk Advice\, Near Deventer\, Netherlands. 3 days\, 2 ni
- ghts. €1\,495 incl. meals and lodging\nThree-day HEAT in a residential s
- etting\, including Red Cross first aid. Registration closes 23 Nov.\n\nBoo
- k: https://globalriskadvice.com/event/heat-training-24-26-november-2026/?u
- tm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=course-c
- alendar&utm_content=gra-heat-nov-2026
-URL:https://globalriskadvice.com/event/heat-training-24-26-november-2026/?u
- tm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=course-c
- alendar&utm_content=gra-heat-nov-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-safety-assistant-radio-operator-kyiv@hostileenvironmentjobs.com
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:job-drc-safety-assistant-radio-operator-kyiv-177308@hostileenvironmentj
+ obs.com
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:Job closes: Safety Assistant (Radio Operator) (Danish Refugee Counc
  il (DRC))
 LOCATION:Kyiv\, Ukraine
-DESCRIPTION:Danish Refugee Council (DRC)\, Kyiv\, Ukraine\nOffice-based rol
- e tracking DRC vehicles and staff movements and passing on security update
- s and alerts.\n\nDetails and how to apply: https://hostileenvironmentjobs.
- com/jobs/drc-safety-assistant-radio-operator-kyiv/
+DESCRIPTION:Danish Refugee Council (DRC)\, Kyiv\, Ukraine\nTrack DRC vehicl
+ e and staff movements from the Kyiv operations room\, run GPS tracking\, a
+ lerts and pre-trip briefings.\n\nDetails and how to apply: https://hostile
+ environmentjobs.com/jobs/drc-safety-assistant-radio-operator-kyiv-177308/
 URL:https://hostileenvironmentjobs.com/jobs/drc-safety-assistant-radio-oper
- ator-kyiv/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-safety-officer-el-obeid@hostileenvironmentjobs.com
-DTSTAMP:20261121T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Job closes: Safety Officer (Danish Refugee Council (DRC))
-LOCATION:El Obeid\, Sudan
-DESCRIPTION:Danish Refugee Council (DRC)\, El Obeid\, Sudan\nHelp DRC's Hea
- d of Safety & Access apply safety policies in Sudan\, tracking staff movem
- ents\, reporting incidents and liaising with authorities.\n\nDetails and h
- ow to apply: https://hostileenvironmentjobs.com/jobs/drc-safety-officer-el
- -obeid/
-URL:https://hostileenvironmentjobs.com/jobs/drc-safety-officer-el-obeid/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-hma-project-manager-damascus@hostileenvironmentjobs.com
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Job closes: Humanitarian Mine Action Project Manager (Programme Man
- ager) (Danish Refugee Council (DRC))
-LOCATION:Al-Kiswah / Damascus\, Syria (with field travel)
-DESCRIPTION:Danish Refugee Council (DRC)\, Al-Kiswah / Damascus\, Syria (wi
- th field travel)\nHelp manage and grow DRC's Syria mine action programme\,
-  leading donor reporting\, proposals\, budgets and grant compliance.\n\nDe
- tails and how to apply: https://hostileenvironmentjobs.com/jobs/drc-hma-pr
- oject-manager-damascus/
-URL:https://hostileenvironmentjobs.com/jobs/drc-hma-project-manager-damascu
- s/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-nts-eore-manager-rural-damascus@hostileenvironmentjobs.com
-DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Job closes: National Non-Technical Survey / Explosive Ordnance Risk
-  Education Manager (Danish Refugee Council (DRC))
-LOCATION:Rural Damascus\, Syria
-DESCRIPTION:Danish Refugee Council (DRC)\, Rural Damascus\, Syria\nLead DRC
- 's non-technical survey\, community liaison and risk education teams in Sy
- ria\, including quality management and SOPs.\n\nDetails and how to apply: 
- https://hostileenvironmentjobs.com/jobs/drc-nts-eore-manager-rural-damascu
- s/
-URL:https://hostileenvironmentjobs.com/jobs/drc-nts-eore-manager-rural-dama
- scus/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:course-csd-basic-heat-nl@hostileenvironmentjobs.com
-DTSTAMP:20261028T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Course starts: Basic HEAT (Hostile Environment Awareness Training) 
- (Soesterberg\, Netherlands)
-LOCATION:Soesterberg\, Netherlands
-DESCRIPTION:Centre for Safety and Development (CSD)\, Soesterberg\, Netherl
- ands. 3 days (more dates monthly). €3\,200 incl. 2 nights\nScenario-base
- d HEAT for NGO\, UN and media staff. Further dates 16 Dec\, 6 Jan and thro
- ugh 2027.\n\nBook: https://www.centreforsafety.org/course/basic-heat-cours
- e/?utm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=cour
- se-calendar&utm_content=csd-basic-heat-nl
-URL:https://www.centreforsafety.org/course/basic-heat-course/?utm_source=ho
- stileenvironmentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_
- content=csd-basic-heat-nl
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-mechanic-mechanical-clearance-mykolaiv@hostileenvironmentjobs.c
- om
-DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Job closes: Mechanic (Mechanical Clearance) (Danish Refugee Council
-  (DRC))
-LOCATION:Mykolaiv\, Ukraine
-DESCRIPTION:Danish Refugee Council (DRC)\, Mykolaiv\, Ukraine\nMaintain and
-  repair DRC's GCS 200 mechanical demining machines supporting clearance te
- ams in Ukraine.\n\nDetails and how to apply: https://hostileenvironmentjob
- s.com/jobs/drc-mechanic-mechanical-clearance-mykolaiv/
-URL:https://hostileenvironmentjobs.com/jobs/drc-mechanic-mechanical-clearan
- ce-mykolaiv/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-drc-country-safety-access-liaison-manager-syria@hostileenvironmentj
- obs.com
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Job closes: Country Safety Access and Liaison Manager (Danish Refug
- ee Council (DRC))
-LOCATION:Damascus\, Syria
-DESCRIPTION:Danish Refugee Council (DRC)\, Damascus\, Syria\nRun DRC Syria'
- s safety risk management system and access and liaison with authorities\, 
- leading a small safety and access team.\n\nDetails and how to apply: https
- ://hostileenvironmentjobs.com/jobs/drc-country-safety-access-liaison-manag
- er-syria/
-URL:https://hostileenvironmentjobs.com/jobs/drc-country-safety-access-liais
- on-manager-syria/
+ ator-kyiv-177308/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -178,6 +43,41 @@ DESCRIPTION:Centre for Safety and Development (CSD)\, Nairobi\, Kenya. 3 da
 URL:https://www.centreforsafety.org/course/basic-heat-course/?utm_source=ho
  stileenvironmentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_
  content=csd-basic-heat-nairobi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-csd-basic-heat-nl@hostileenvironmentjobs.com
+DTSTAMP:20261028T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Course starts: Basic HEAT (Hostile Environment Awareness Training) 
+ (Soesterberg\, Netherlands)
+LOCATION:Soesterberg\, Netherlands
+DESCRIPTION:Centre for Safety and Development (CSD)\, Soesterberg\, Netherl
+ ands. 3 days (more dates monthly). €3\,200 incl. 2 nights\nScenario-base
+ d HEAT for NGO\, UN and media staff. Further dates 6 Jan\, 13 Jan and thro
+ ugh 2027.\n\nBook: https://www.centreforsafety.org/course/basic-heat-cours
+ e/?utm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=cour
+ se-calendar&utm_content=csd-basic-heat-nl
+URL:https://www.centreforsafety.org/course/basic-heat-course/?utm_source=ho
+ stileenvironmentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_
+ content=csd-basic-heat-nl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:job-drc-safety-manager-deputy-head-kyiv@hostileenvironmentjobs.com
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Job closes: Safety Manager (Deputy Head of Safety) (Danish Refugee 
+ Council (DRC))
+LOCATION:Kyiv\, Ukraine (non-family)
+DESCRIPTION:Danish Refugee Council (DRC)\, Kyiv\, Ukraine (non-family)\nDep
+ utise for the Head of Safety on DRC Ukraine's safety risk management syste
+ m and run the daily operations room.\n\nDetails and how to apply: https://
+ hostileenvironmentjobs.com/jobs/drc-safety-manager-deputy-head-kyiv/
+URL:https://hostileenvironmentjobs.com/jobs/drc-safety-manager-deputy-head-
+ kyiv/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
