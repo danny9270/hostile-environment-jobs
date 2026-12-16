@@ -48,6 +48,14 @@ def pick(items, day, period=7):
     return items[(day.toordinal() // period) % len(items)] if items else None
 
 
+def closing_date(j):
+    """The job's closing date, or None when it has none or it isn't a date (e.g. "Rolling")."""
+    try:
+        return datetime.date.fromisoformat(j.get("closing") or "")
+    except ValueError:
+        return None
+
+
 def money(n, cur):
     sym = {"GBP": "£", "USD": "$", "EUR": "€"}.get(cur, "")
     return f"{sym}{n:,}" if sym else f"{n:,} {cur}"
@@ -65,8 +73,8 @@ def job_spotlight(day, network):
     mark = CATEGORY_EMOJI.get(j.get("category"), "📌")
     reqs = [r for r in j.get("requirements", [])][:3]
     closes = ""
-    if j.get("closing"):
-        closes = "⏳ Closes " + datetime.date.fromisoformat(j["closing"]).strftime("%a %-d %b") + "\n"
+    if closing_date(j):
+        closes = "⏳ Closes " + closing_date(j).strftime("%a %-d %b") + "\n"
     salary = f"💷 {j['salary']}\n" if j.get("salary") and not j["salary"].startswith("Not stated") else ""
     url = link(f"/jobs/{j['id']}/", network, "job")
     if network == "facebook":
@@ -235,8 +243,8 @@ def job_of_the_day(day, network):
     j = open_jobs[day.toordinal() % len(open_jobs)]
     mark = CATEGORY_EMOJI.get(j.get("category"), "📌")
     closes = ""
-    if j.get("closing"):
-        closes = " · closes " + datetime.date.fromisoformat(j["closing"]).strftime("%-d %b")
+    if closing_date(j):
+        closes = " · closes " + closing_date(j).strftime("%-d %b")
     return (f"{mark} Job of the day: {j['title']}\n🏢 {j['employer']}\n📍 {j['location']}{closes}\n\n"
             f"Details and apply 👇\n{link(f'/jobs/{j['id']}/', network, 'jotd')}")
 
