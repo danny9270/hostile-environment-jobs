@@ -1,0 +1,40 @@
+# When new jobs land in jobs.json, adds one Instagram post per job (up to 3 per run) to social/instagram.xml
+# and draws its branded 1080x1350 card at social/ig/<job id>.jpg.
+# Zapier's "HE Jobs → Instagram" workflow watches the feed and publishes each new post to Instagram.
+# Run it by hand from the Actions tab if needed.
+name: Instagram job posts
+on:
+  push:
+    branches: [main]
+    paths: [jobs.json, scripts/instagram_feed.py, scripts/instagram_cards.js]
+  schedule:
+    - cron: "30 8 * * *"   # picks up anything a busy refresh day left over
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: social-feed
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/instagram_feed.py
+      - name: Draw the job cards
+        run: |
+          npm install --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node scripts/instagram_cards.js
+      - name: Publish the feed and cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add social/instagram.xml social/ig
+          if git diff --cached --quiet; then echo "No new Instagram posts"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Instagram job posts $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Pushes made with the workflow token don't start a Pages build on their own.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
