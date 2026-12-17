@@ -10,61 +10,6 @@ X-WR-CALDESC:Course start dates and job closing dates from hostileenvironme
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:job-drc-safety-assistant-radio-operator-kyiv-177308@hostileenvironmentj
- obs.com
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Job closes: Safety Assistant (Radio Operator) (Danish Refugee Counc
- il (DRC))
-LOCATION:Kyiv\, Ukraine
-DESCRIPTION:Danish Refugee Council (DRC)\, Kyiv\, Ukraine\nTrack DRC vehicl
- e and staff movements from the Kyiv operations room\, run GPS tracking\, a
- lerts and pre-trip briefings.\n\nDetails and how to apply: https://hostile
- environmentjobs.com/jobs/drc-safety-assistant-radio-operator-kyiv-177308/
-URL:https://hostileenvironmentjobs.com/jobs/drc-safety-assistant-radio-oper
- ator-kyiv-177308/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:course-csd-basic-heat-nairobi@hostileenvironmentjobs.com
-DTSTAMP:20261028T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Course starts: Basic HEAT (Hostile Environment Awareness Training) 
- (Nairobi\, Kenya)
-LOCATION:Nairobi\, Kenya
-DESCRIPTION:Centre for Safety and Development (CSD)\, Nairobi\, Kenya. 3 da
- ys. €3\,200 incl. 2 nights\nThe same CSD HEAT course run in Nairobi\, ha
- ndy for East Africa based staff. 2027 dates from March.\n\nBook: https://w
- ww.centreforsafety.org/course/basic-heat-course/?utm_source=hostileenviron
- mentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_content=csd-
- basic-heat-nairobi
-URL:https://www.centreforsafety.org/course/basic-heat-course/?utm_source=ho
- stileenvironmentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_
- content=csd-basic-heat-nairobi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:course-csd-basic-heat-nl@hostileenvironmentjobs.com
-DTSTAMP:20261028T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Course starts: Basic HEAT (Hostile Environment Awareness Training) 
- (Soesterberg\, Netherlands)
-LOCATION:Soesterberg\, Netherlands
-DESCRIPTION:Centre for Safety and Development (CSD)\, Soesterberg\, Netherl
- ands. 3 days (more dates monthly). €3\,200 incl. 2 nights\nScenario-base
- d HEAT for NGO\, UN and media staff. Further dates 6 Jan\, 13 Jan and thro
- ugh 2027.\n\nBook: https://www.centreforsafety.org/course/basic-heat-cours
- e/?utm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=cour
- se-calendar&utm_content=csd-basic-heat-nl
-URL:https://www.centreforsafety.org/course/basic-heat-course/?utm_source=ho
- stileenvironmentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_
- content=csd-basic-heat-nl
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:job-drc-safety-manager-deputy-head-kyiv@hostileenvironmentjobs.com
 DTSTAMP:20261127T000000Z
 DTSTART;VALUE=DATE:20261217
@@ -132,6 +77,25 @@ DESCRIPTION:3rg Security Training\, Poole\, Dorset\, UK. 23 days. £3\,300
 URL:https://www.3rg.co.uk/store/p/4th-26th-january-2027-close-protection-fr
  ec-3-course-deposit?utm_source=hostileenvironmentjobs&utm_medium=referral&
  utm_campaign=course-calendar&utm_content=3rg-cp-frec3-jan-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-csd-basic-heat-nl@hostileenvironmentjobs.com
+DTSTAMP:20261028T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Course starts: Basic HEAT (Hostile Environment Awareness Training) 
+ (Soesterberg\, Netherlands)
+LOCATION:Soesterberg\, Netherlands
+DESCRIPTION:Centre for Safety and Development (CSD)\, Soesterberg\, Netherl
+ ands. 3 days (more dates monthly). €3\,200 incl. 2 nights\nScenario-base
+ d HEAT for NGO\, UN and media staff. Further dates 13 Jan\, 25 Jan and thr
+ ough 2027.\n\nBook: https://www.centreforsafety.org/course/basic-heat-cour
+ se/?utm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=cou
+ rse-calendar&utm_content=csd-basic-heat-nl
+URL:https://www.centreforsafety.org/course/basic-heat-course/?utm_source=ho
+ stileenvironmentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_
+ content=csd-basic-heat-nl
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -306,6 +270,25 @@ DESCRIPTION:Invictus Strategic Solutions Ltd\, Near Bicester\, Oxfordshire\
 URL:https://invictusstrategicsolutions.com/?utm_source=hostileenvironmentjo
  bs&utm_medium=referral&utm_campaign=course-calendar&utm_content=invictus-f
  rec3-2027-03-08
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-csd-basic-heat-nairobi@hostileenvironmentjobs.com
+DTSTAMP:20261028T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Course starts: Basic HEAT (Hostile Environment Awareness Training) 
+ (Nairobi\, Kenya)
+LOCATION:Nairobi\, Kenya
+DESCRIPTION:Centre for Safety and Development (CSD)\, Nairobi\, Kenya. 3 da
+ ys. €3\,200 incl. 2 nights\nThe same CSD HEAT course run in Nairobi\, ha
+ ndy for East Africa based staff. Further 2027 dates in April\, May and Jun
+ e.\n\nBook: https://www.centreforsafety.org/course/basic-heat-course/?utm_
+ source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=course-cale
+ ndar&utm_content=csd-basic-heat-nairobi
+URL:https://www.centreforsafety.org/course/basic-heat-course/?utm_source=ho
+ stileenvironmentjobs&utm_medium=referral&utm_campaign=course-calendar&utm_
+ content=csd-basic-heat-nairobi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
