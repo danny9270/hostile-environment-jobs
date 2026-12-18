@@ -369,6 +369,26 @@ URL:https://invictusstrategicsolutions.com/?utm_source=hostileenvironmentjo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:course-bluespear-heat-2027-05-17@hostileenvironmentjobs.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Course starts: Hostile Environment Awareness Training (HEAT) (Belgi
+ um)
+LOCATION:Belgium
+DESCRIPTION:BLUESPEAR HEAT\, Belgium. 4 days (17-20 May 2027). €2\,500 + 
+ VAT\n4-day/3-night immersive HEAT for journalists\, humanitarians and fron
+ tline staff\, ending with a full field exercise. €2\,500 + 21% VAT incl.
+  accommodation\, meals and certificate. 2027 dates: 17-20 May and 13-16 De
+ c in Belgium\; Croatia Sep/Oct 2027 (TBC).\n\nBook: https://www.bluespear.
+ eu/?utm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=cou
+ rse-calendar&utm_content=bluespear-heat-2027-05-17
+URL:https://www.bluespear.eu/?utm_source=hostileenvironmentjobs&utm_medium=
+ referral&utm_campaign=course-calendar&utm_content=bluespear-heat-2027-05-1
+ 7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:course-invictus-frec3-2027-06-07@hostileenvironmentjobs.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270607
@@ -386,6 +406,26 @@ DESCRIPTION:Invictus Strategic Solutions Ltd\, Near Bicester\, Oxfordshire\
 URL:https://invictusstrategicsolutions.com/?utm_source=hostileenvironmentjo
  bs&utm_medium=referral&utm_campaign=course-calendar&utm_content=invictus-f
  rec3-2027-06-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:course-bluespear-heat-2027-12-13@hostileenvironmentjobs.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Course starts: Hostile Environment Awareness Training (HEAT) (Belgi
+ um)
+LOCATION:Belgium
+DESCRIPTION:BLUESPEAR HEAT\, Belgium. 4 days (13-16 Dec 2027). €2\,500 + 
+ VAT\n4-day/3-night immersive HEAT for journalists\, humanitarians and fron
+ tline staff\, ending with a full field exercise. €2\,500 + 21% VAT incl.
+  accommodation\, meals and certificate. 2027 dates: 17-20 May and 13-16 De
+ c in Belgium\; Croatia Sep/Oct 2027 (TBC).\n\nBook: https://www.bluespear.
+ eu/?utm_source=hostileenvironmentjobs&utm_medium=referral&utm_campaign=cou
+ rse-calendar&utm_content=bluespear-heat-2027-12-13
+URL:https://www.bluespear.eu/?utm_source=hostileenvironmentjobs&utm_medium=
+ referral&utm_campaign=course-calendar&utm_content=bluespear-heat-2027-12-1
+ 3
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
