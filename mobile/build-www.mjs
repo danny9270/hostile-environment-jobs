@@ -34,6 +34,8 @@ html = html.replace(/<footer>[\s\S]*?<\/footer>/, `<footer><div class="wrap">
   <a href="${SITE}/terms/">Terms</a>
   <a href="mailto:contact@hostileenvironmentjobs.com">Contact us</a>
 </div></footer>`);
+// The phone menu button only opens the website menu taken out above, so it goes too.
+html = html.replace(/<button class="menu-btn"[\s\S]*?<\/button>\n?/, "");
 html = html.replace(/<script data-goatcounter[^>]*><\/script>\n?/, "");
 html = html.replace(/<link rel="manifest"[^>]*>\n?/, "");
 
