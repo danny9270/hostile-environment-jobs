@@ -46,5 +46,33 @@
   ],
   "about": "Groundsitrep puts open-source security incidents across the Middle East and North Africa on one map and checks them against your own sites and routes. Field teams get alerts for serious incidents near their sites, a 07:00 morning brief, and CASEVAC plans with road routes to the nearest capable hospitals, rechecked every day.\n\nIt is built for NGO, mine action and security managers running teams in Syria, Iraq, Yemen, Lebanon, Libya, Palestine and Sudan. Ask for a free trial at info@groundsitrep.com.",
   "logo": "/logos/groundsitrep.png"
+ },
+ {
+  "id": "bluespear-heat",
+  "name": "BLUESPEAR HEAT",
+  "aliases": [
+   "Bluespear",
+   "BLUESPEAR HEAT",
+   "Bluespear HEAT",
+   "TSN Consulting",
+   "BLUESPEAR HEAT - TSN Consulting"
+  ],
+  "partner": true,
+  "featured_until": "2027-02-15",
+  "joined": "2026-12-17",
+  "tagline": "Immersive 4-day Hostile Environment Awareness Training in Belgium, with a 3-year international HEAT certificate",
+  "booking_email": "info@bluespear.eu",
+  "website": "https://www.bluespear.eu/",
+  "products_url": "https://www.bluespear.eu/",
+  "products_label": "Register on their website",
+  "based": "Belgium (TSN Consulting)",
+  "works_in": "Belgium, with a course in Croatia planned for 2027",
+  "sectors": [
+   "Hostile environment training",
+   "Journalist safety",
+   "Humanitarian security"
+  ],
+  "about": "BLUESPEAR HEAT is a Belgium-based Hostile Environment Awareness Training programme for journalists, humanitarians and frontline professionals, run by TSN Consulting.\n\nThe course lasts 4 days and 3 nights and runs as one continuous immersive exercise, ending with a full field training exercise on the final day. Participants receive a 3-year international HEAT certificate. The fee covers accommodation, all meals, study material and certification.",
+  "logo": "/logos/bluespear.png"
  }
 ]
