@@ -1,0 +1,24 @@
+# Puts the App Store screenshots in mobile/store/screenshots/ into App Store Connect whenever they change on main.
+# Uses the same App Store Connect API key secrets as the iPhone build (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8).
+name: Store listing
+on:
+  push:
+    branches: [main]
+    paths: [mobile/store/screenshots/**, mobile/store/asc_screenshots.py, .github/workflows/store-listing.yml]
+  workflow_dispatch:
+
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyjwt cryptography requests
+      - name: Upload screenshots to App Store Connect
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: python mobile/store/asc_screenshots.py
