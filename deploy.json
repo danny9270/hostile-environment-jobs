@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:20:55Z",
+ "updated": "2026-12-22T12:06:01Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -2464,9 +2464,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/iraq",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-11-18",
-    "reviewed": "2026-11-18",
+    "updated": "2026-12-22",
+    "reviewed": "2026-12-22",
     "changes": [
+     {
+      "date": "2026-12-22",
+      "note": "Updated emergency services contact details in Iraq and the Kurdistan region of Iraq (‘Health’ and 'Getting help' pages)."
+     },
      {
       "date": "2026-11-18",
       "note": "Updated information about regional tensions (‘Warnings and insurance’ page)."
@@ -2482,10 +2486,6 @@
      {
       "date": "2026-06-19",
       "note": "FCDO no longer advises against all travel to Federal Iraq and the Kurdistan Region of Iraq but continues to advise against all travel to parts of Federal Iraq and against all but essential travel to other parts of Federal Iraq and the Kurdistan Region of Iraq. Updated information about regional…"
-     },
-     {
-      "date": "2026-05-06",
-      "note": "Updated information about risks from terrorist kidnap (‘Safety and security’ page)."
      }
     ],
     "warnings": [
@@ -3239,7 +3239,7 @@
    "us": {
     "level": 3,
     "title": "Reconsider Travel",
-    "date": "2026-10-23",
+    "date": "2026-12-21",
     "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
    },
    "reports": []
