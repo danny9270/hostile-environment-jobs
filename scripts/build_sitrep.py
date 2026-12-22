@@ -23,6 +23,16 @@ NOTE = SITREP / "note.txt"
 A = 'style="color:#c2410c"'
 H2 = 'style="font-size:18px;margin:28px 0 8px;text-transform:uppercase;letter-spacing:.04em"'
 SMALL = 'style="color:#666;font-size:14px"'
+BOX = 'style="border:1px solid #c2410c;border-radius:8px;padding:14px 16px;margin:24px 0"'
+# Every issue ends with a "refer a mate" nudge and a call for anonymous pay figures and company reviews.
+REFER = (f'<div {BOX}><p style="margin:0 0 8px"><b>Refer a mate</b></p>'
+         f'<p style="margin:0 0 8px">Know someone between contracts or leaving the forces? Forward them this email, or send them '
+         f'<a {A} href="{SITE}/?utm_source=sitrep&utm_medium=email&utm_campaign=refer#sitrep">the free sign-up link</a>.</p>'
+         f'<p style="margin:0">Use <a {A} href="{SITE}/app/?utm_source=sitrep&utm_medium=email&utm_campaign=refer">The App</a>? '
+         f'Your own referral link is on the Account tab. Every 3 mates who subscribe through it gets you another year of alerts free.</p></div>')
+GIVE_BACK = (f'<p>Two minutes to help the next person: <a {A} href="{SITE}/pay/?utm_source=sitrep&utm_medium=email#report">share what your last job paid</a> '
+             f'or <a {A} href="{SITE}/companies/?utm_source=sitrep&utm_medium=email#write">review a company you\'ve worked for</a>. '
+             f'Both are anonymous and checked before anything goes up.</p>')
 
 
 def is_date(d):
@@ -83,8 +93,8 @@ def content(day, issue, previous):
         parts.append(f'<p>Member discounts from all our partners are on <a {A} href="{SITE}/deals/">the partner deals page</a>.</p>')
     parts.append(f'<p>See every job, filter by trade and region, and add course dates to your calendar at '
                  f'<a {A} href="{SITE}/">hostileenvironmentjobs.com</a>.</p>'
-                 f'<p>Hiring or running a course? <a {A} href="{SITE}/#post">List it free</a>. '
-                 f'Know someone leaving the forces? Forward them this email.</p>'
+                 f'<p>Hiring or running a course? <a {A} href="{SITE}/#post">List it free</a>.</p>'
+                 + REFER + GIVE_BACK +
                  f'<p>Stay safe,<br>H.E. Jobs Team</p>')
     subject = f"Sitrep #{issue}: " + (f"{len(new)} new job{'s' if len(new) != 1 else ''}" if previous and new else f"{len(jobs)} open jobs")
     subject += f", {len(upcoming)} course date{'s' if len(upcoming) != 1 else ''}" if upcoming else ""
