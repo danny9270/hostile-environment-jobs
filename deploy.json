@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:56:41Z",
+ "updated": "2026-12-25T11:47:57Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -22,9 +22,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/somalia",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-06-04",
-    "reviewed": "2026-06-04",
+    "updated": "2026-12-24",
+    "reviewed": "2026-12-24",
     "changes": [
+     {
+      "date": "2026-12-24",
+      "note": "This travel advice has been reviewed for accuracy with changes made throughout, including to the Terrorism, Political situation, Crime and Public offences sections (‘Safety and Security’ page)"
+     },
      {
       "date": "2026-06-04",
       "note": "Updated information about the political situation ('Safety and security' page)."
@@ -40,22 +44,18 @@
      {
       "date": "2026-05-12",
       "note": "New information about the Somaliland Re-recognition Day (‘Warnings and insurance’ page)."
-     },
-     {
-      "date": "2026-01-26",
-      "note": "Removal of information about risks from large gatherings and celebratory gunfire."
      }
     ],
     "warnings": [
      "FCDO advises against all travel to Somalia, including Somaliland, except for the regions of Awdal, Maroodijeh, and Sahil.",
-     "FCDO advises against all but essential travel to the regions of Awdal, Maroodijeh, and Sahil.",
+     "FCDO advises against all but essential travel to the Awdal, Maroodijeh, and Sahil regions of Somaliland.",
      "This is due to the threat from terrorist groups and continuing violence. If you choose to remain in Somalia, you do so at your own risk. You should have a personal emergency plan that does not rely on the UK government.",
-     "Find out more about why FCDO advises against travel. There has recently been an increase in fighting between al-Shabaab and the Somali Government close to the capital Mogadishu. Please see the Terrorism section for more information."
+     "Find out more about why FCDO advises against travel. Please see the Terrorism section for more information."
     ],
     "security": [
      {
       "heading": "Terrorism in Somalia",
-      "text": "Terrorists are very likely to try to carry out attacks in Somalia, including Somaliland. The terrorist group Al Shabaab, and other groups opposed to the Federal Government, continue to carry out frequent attacks, including in the capital Mogadishu. Terrorist groups operating in Somalia have made threats against westerners and those working for western organisations in Somalia, including Somaliland.",
+      "text": "Terrorists are very likely to try to carry out attacks in Somalia, including Somaliland. There are multiple terrorist groups operating in Somalia. The terrorist group Al Shabaab, and other groups opposed to the Federal Government, continue to carry out frequent attacks, including in the capital Mogadishu. There has been significant fighting outside of Mogadishu, including in South West State, Jubaland, and…",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
      },
      {
@@ -65,17 +65,17 @@
      },
      {
       "heading": "Political situation",
-      "text": "Somalia may see an increased risk of politically motivated unrest in the period around 15 May 2026. Past unrest has included protests and incidents of violence, including fatalities. On 3 June 2026, there were clashes in Mogadishu between Somali Security Forces and opposition forces. Political and community-based violence is common across Somalia, including Somaliland, and can flare up with little warning. Take care…",
+      "text": "Somalia is experiencing an increased risk of political violence, including armed clashes between government forces and rival political or regional groups, sometimes with heavy casualties and serious impact on civilians. Political tensions between the Federal Government and Federal Member States, or other groups can escalate rapidly into violence. Recent violence in Baidoa and elsewhere in South West State…",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
      },
      {
       "heading": "Crime",
-      "text": "There is a dangerous level of criminal activity by armed militia throughout Somalia. There have been murders, armed robbery and criminal kidnaps. The humanitarian situation in Somalia has led to a large displacement of people, and a growth in refugee camps which are overpopulated. Food and health insecurity has led to an increase in crime, particularly around the refugee camps.",
+      "text": "Crime is widespread across Somalia, including murder, armed robbery, criminal kidnapping, theft, and carjacking. Criminal activity can involve firearms, and incidents may turn violent. The risk is heightened by the widespread availability of weapons and limited law enforcement capacity in many areas. Avoid travelling alone, particularly after dark, and remain alert to your surroundings.",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
      },
      {
       "heading": "Border areas",
-      "text": "Check with local authorities before travelling to the border, and monitor travel advice for your destination: Ethiopia, Kenya or Djibouti. If you try to cross the border without the correct documents, officials may stop you. Land borders with countries neighbouring Somalia may close at short notice. You may get a fine or detention for illegally crossing borders. The land border with Kenya is currently closed due to…",
+      "text": "Check with local authorities before travelling to the border, and monitor travel advice for your destination: Ethiopia, Kenya or Djibouti. If you try to cross the border without the correct documents, officials may stop you. Land borders between Somalia, including Somaliland, and neighbouring countries may close or become inaccessible at short notice due to security developments. Border crossings may be subject to…",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia/regional-risks"
      }
     ],
@@ -92,7 +92,7 @@
      },
      {
       "heading": "Public offences",
-      "text": "Somalia has adopted Sharia law but is yet to implement it throughout the country. Al-Shabaab and other insurgent groups often have an extreme view on how to apply Sharia law. It’s illegal for Somali Muslims to convert to another religion or promote any religion other than Islam.",
+      "text": "Islamic law (Sharia) influences Somalia’s legal system, but laws and their enforcement vary across the country. Al-Shabaab imposes a strict interpretation of Sharia law in areas under its control, with severe punishments for perceived violations. It’s illegal for Somali Muslims to convert to another religion or…",
       "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
      },
      {
@@ -119,11 +119,7 @@
     "visa": [
      {
       "heading": "Visa requirements",
-      "text": "You must have a visa to enter Somalia, including Somaliland."
-     },
-     {
-      "heading": "E-Visa data breach",
-      "text": "There are reports of a data breach affecting Somalia’s eVisa system Leaked data from the breach includes visa applicants’ names, photos, dates and places of birth, email addresses, marital status, and home addresses. This data breach is ongoing and could expose any personal data you enter into the system,"
+      "text": "You must have a visa to enter Somalia, including Somaliland. An eVisa is required before travelling to Somalia. Consider the risks before applying. Somalia’s eVisa system has been subject to a data breach. Leaked data from the breach included visa applicants’ names, photos, dates and places of birth, email addresses, marital status, and home addresses. This data breach is ongoing and could expose any personal data you enter into the system."
      }
     ],
     "visa_url": "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
@@ -553,9 +549,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/kenya",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-11-06",
-    "reviewed": "2026-11-06",
+    "updated": "2026-12-24",
+    "reviewed": "2026-12-24",
     "changes": [
+     {
+      "date": "2026-12-24",
+      "note": "New information about Ebola screening (‘Entry requirements’ and 'Health' pages)."
+     },
      {
       "date": "2026-11-06",
       "note": "FCDO now advises against all but essential travel to Moyale Town and up to 5km around it, including to the border with Ethiopia. Updated information about the Kenya-Ethiopia border ('Warnings and insurance' and 'Regional risks' pages)."
@@ -571,10 +571,6 @@
      {
       "date": "2026-10-16",
       "note": "New information about Ebola screening (‘Entry requirements’ page)."
-     },
-     {
-      "date": "2026-10-13",
-      "note": "Updated information about travel health insurance requirements for entry into Kenya (See ‘Mandatory Travel Insurance’ on the ‘Entry requirements’ page)."
      }
     ],
     "warnings": [
