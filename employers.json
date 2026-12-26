@@ -74,5 +74,32 @@
   ],
   "about": "BLUESPEAR HEAT is a Belgium-based Hostile Environment Awareness Training programme for journalists, humanitarians and frontline professionals, run by TSN Consulting.\n\nThe course lasts 4 days and 3 nights and runs as one continuous immersive exercise, ending with a full field training exercise on the final day. Participants receive a 3-year international HEAT certificate. The fee covers accommodation, all meals, study material and certification.",
   "logo": "/logos/bluespear.png"
+ },
+ {
+  "id": "guardians-without-borders",
+  "name": "Guardians Without Borders",
+  "aliases": [
+   "Guardians Without Borders",
+   "Guardians Without Borders Ltd",
+   "Guardians Without  Borders Ltd"
+  ],
+  "partner": true,
+  "featured_until": "2027-03-26",
+  "joined": "2026-12-26",
+  "tagline": "Media safety advisors, medical and security support, and accredited FREC, HEAT and Media Safety Advisor training from Herefordshire, UK",
+  "booking_email": "info@guardianswithoutborders.com",
+  "website": "https://www.guardianswithoutborders.com/",
+  "products_url": "https://www.guardianswithoutborders.com/training",
+  "products_label": "See all their courses",
+  "based": "Herefordshire, UK",
+  "works_in": "Worldwide (57 countries operated); courses in Herefordshire, on location or online",
+  "sectors": [
+   "Media safety",
+   "Hostile environment training",
+   "Pre-hospital medical training",
+   "NGO security"
+  ],
+  "about": "Guardians Without Borders provides experienced media safety advisors, risk management, medical and security support, specialist training and equipment for journalists, film and TV crews, NGOs and expeditions working in uncertain and high-risk environments. Their team are paramedic or EMT trained and work with trusted local personnel, with a low-profile, intelligence-led approach.\n\nThey are a Qualsafe and Highfield approved training centre. Courses include FREC 3 and FREC 4, the Highfield Level 5 Media Safety and Risk Management Advisor (MSRMA) course, HEAT, drone threat awareness, workplace first aid and bespoke medical training, delivered at their UK training school in Herefordshire, on location worldwide or online.",
+  "logo": "/logos/guardians-without-borders.png"
  }
 ]
