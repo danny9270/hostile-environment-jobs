@@ -23,5 +23,8 @@
   {"role": "Camp / Life Support Manager", "category": "Life Support & Logistics", "region": "Africa", "where": "Somalia, South Sudan and similar", "low": 250, "high": 450, "currency": "USD", "per": "day", "basis": "estimate"},
   {"role": "HEAT / Hostile Environment Trainer (freelance)", "category": "Training", "region": "Europe", "where": "UK and European courses", "low": 250, "high": 450, "currency": "GBP", "per": "day", "basis": "estimate"}
  ],
- "reports": []
+ "reports": [
+  {"role": "EOD Field Manager", "category": "EOD", "region": "Worldwide", "country": "Post-conflict countries", "employer_type": "NGO or charity", "amount": 150, "currency": "USD", "per": "day", "year": 2026, "rotation": "8 weeks on / 2 off", "experience": "10+ years", "extras": "Paid R&R"},
+  {"role": "Offshore Medic", "category": "Medical", "region": "Europe", "country": "UK offshore", "employer_type": "Oil and gas", "amount": 400, "currency": "GBP", "per": "day", "year": 2026, "rotation": "4 on / 4 off", "experience": "10+ years", "extras": "Travel and transit accommodation usually covered; higher rate possible with NEBOSH safety duties"}
+ ]
 }
