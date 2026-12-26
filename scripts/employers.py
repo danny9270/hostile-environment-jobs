@@ -3,7 +3,8 @@
 build_pages.py imports this. Employers who pay for a profile go in employers.json; a job is featured
 while its "featured_until" date hasn't passed, or while its employer's profile is live.
 A profile's "offer" is a deal for our users (shown on its page, its jobs and courses, and /deals/), and
-"booking_email" turns on a "Request a booking" form for its courses, copied to contact@ so we see every booking.
+"booking_email" turns on a "Request a booking" form for its courses, copied to contact@ so we see every booking;
+"hide_places": true drops the form's "Places" (number of students) box, for providers who don't want it asked.
 An employer with "partner": true is a founding partner: the featured employer plan given free until its
 "featured_until" date, shown with a "Founding partner" badge and named on the Advertise page.
 A profile with "service": true is a partner that sells a product or service rather than hiring (a tool, an insurer):
@@ -111,7 +112,7 @@ def booking_form(x, courses, e):
   </div>
   <div class="row">
     <label>Phone (optional) <input name="phone" type="tel"></label>
-    <label>Places <input name="places" type="number" min="1" value="1"></label>
+{'' if x.get('hide_places') else '    <label>Places <input name="places" type="number" min="1" value="1"></label>'}
   </div>
   <label>Anything else (funding such as ELCAS, dates that suit you) <textarea name="details" rows="3"></textarea></label>
   <button class="btn primary" type="submit">Send booking request</button>
