@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:16:15Z",
+ "updated": "2026-12-27T11:26:52Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -2045,9 +2045,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-12-15",
-    "reviewed": "2026-12-15",
+    "updated": "2026-12-27",
+    "reviewed": "2026-12-27",
     "changes": [
+     {
+      "date": "2026-12-27",
+      "note": "Update on demonstrations and access to Beirut airport ('Warnings and insurance' page)."
+     },
      {
       "date": "2026-12-15",
       "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra’a, Zekak al Blat, Jnah, Bir Hassan and areas of route 51. Additional information about ongoing Hizballah protests…"
@@ -2063,10 +2067,6 @@
      {
       "date": "2026-08-10",
       "note": "FCDO has changed the areas of Lebanon where it advises against all travel or all but essential travel. FCDO no longer advises against all travel or all but essential travel to some parts of Lebanon. FCDO continues to advise against all travel and all but essential travel to other areas of Lebanon."
-     },
-     {
-      "date": "2026-05-21",
-      "note": "Updated information about regional tensions and conflict affecting Lebanon (‘Warnings and insurance’ page)."
      }
     ],
     "warnings": [
