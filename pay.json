@@ -25,6 +25,7 @@
  ],
  "reports": [
   {"role": "EOD Field Manager", "category": "EOD", "region": "Worldwide", "country": "Post-conflict countries", "employer_type": "NGO or charity", "amount": 150, "currency": "USD", "per": "day", "year": 2026, "rotation": "8 weeks on / 2 off", "experience": "10+ years", "extras": "Paid R&R"},
-  {"role": "Offshore Medic", "category": "Medical", "region": "Europe", "country": "UK offshore", "employer_type": "Oil and gas", "amount": 400, "currency": "GBP", "per": "day", "year": 2026, "rotation": "4 on / 4 off", "experience": "10+ years", "extras": "Travel and transit accommodation usually covered; higher rate possible with NEBOSH safety duties"}
+  {"role": "Offshore Medic", "category": "Medical", "region": "Europe", "country": "UK offshore", "employer_type": "Oil and gas", "amount": 400, "currency": "GBP", "per": "day", "year": 2026, "rotation": "4 on / 4 off", "experience": "10+ years", "extras": "Travel and transit accommodation usually covered; higher rate possible with NEBOSH safety duties"},
+  {"role": "Close Protection Team Leader", "category": "Security", "region": "Africa", "country": "Libya", "employer_type": "Private security company", "amount": 355, "currency": "USD", "per": "day", "year": 2026, "rotation": "8 on / 4 off", "experience": "5-10 years", "extras": "Flights and accommodation"}
  ]
 }
