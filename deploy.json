@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:43:28Z",
+ "updated": "2027-01-01T13:12:19Z",
  "errors": [
   "ReliefWeb: HTTP Error 403: Forbidden"
  ],
@@ -1751,9 +1751,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/israel",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-12-01",
-    "reviewed": "2026-12-01",
+    "updated": "2026-12-31",
+    "reviewed": "2026-12-31",
     "changes": [
+     {
+      "date": "2026-12-31",
+      "note": "Update on political protests across Israel ('Warnings and insurance' page)."
+     },
      {
       "date": "2026-12-01",
       "note": "Updated information about location of recent violent incidents (‘Regional risks’ page)."
@@ -1769,10 +1773,6 @@
      {
       "date": "2026-10-27",
       "note": "Updated information about Regional tensions (‘Warnings and insurance’ page)"
-     },
-     {
-      "date": "2026-07-22",
-      "note": "Updated information about regional tensions, including information about recent strikes and retaliatory attacks by Iran ('Warnings insurance') page."
      }
     ],
     "warnings": [
@@ -1898,9 +1898,13 @@
     "url": "https://www.gov.uk/foreign-travel-advice/palestine",
     "level": 3,
     "alert": "FCDO advises against all travel to parts of the country",
-    "updated": "2026-12-01",
-    "reviewed": "2026-12-01",
+    "updated": "2026-12-31",
+    "reviewed": "2026-12-31",
     "changes": [
+     {
+      "date": "2026-12-31",
+      "note": "Update on political protests across Israel ('Warnings and insurance' page)."
+     },
      {
       "date": "2026-12-01",
       "note": "Updated information about location of recent violent incidents (‘Regional risks’ page)."
@@ -1916,10 +1920,6 @@
      {
       "date": "2026-10-27",
       "note": "Updated information about Regional tensions (‘Warnings and insurance’ page)"
-     },
-     {
-      "date": "2026-07-22",
-      "note": "Updated information about regional tensions, including information about recent strikes and retaliatory attacks by Iran ('Warnings insurance') page."
      }
     ],
     "warnings": [
