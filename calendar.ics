@@ -10,42 +10,6 @@ X-WR-CALDESC:Course start dates and job closing dates from hostileenvironme
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:job-irc-humanitarian-access-safety-security-advisor@hostileenvironmentj
- obs.com
-DTSTAMP:20261021T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Job closes: Humanitarian Access\, Safety and Security Advisor (Inte
- rnational Rescue Committee (IRC))
-LOCATION:Nairobi\, Kenya or UK (or any IRC office)
-DESCRIPTION:International Rescue Committee (IRC)\, Nairobi\, Kenya or UK (o
- r any IRC office)\nEmergency-focused adviser supporting IRC teams on human
- itarian access\, safety and security in new and escalating crises.\n\nDeta
- ils and how to apply: https://hostileenvironmentjobs.com/jobs/irc-humanita
- rian-access-safety-security-advisor/
-URL:https://hostileenvironmentjobs.com/jobs/irc-humanitarian-access-safety-
- security-advisor/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:job-irc-regional-safety-security-director-east-africa@hostileenvironmen
- tjobs.com
-DTSTAMP:20261024T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Job closes: Regional Safety & Security Director (International Resc
- ue Committee (IRC))
-LOCATION:Nairobi\, Kenya (covering Kenya\, Uganda\, Ethiopia)
-DESCRIPTION:International Rescue Committee (IRC)\, Nairobi\, Kenya (coverin
- g Kenya\, Uganda\, Ethiopia)\nLead safety and security risk management for
-  IRC programmes across East Africa\, mentoring country security teams.\n\n
- Details and how to apply: https://hostileenvironmentjobs.com/jobs/irc-regi
- onal-safety-security-director-east-africa/
-URL:https://hostileenvironmentjobs.com/jobs/irc-regional-safety-security-di
- rector-east-africa/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:course-3rg-cp-frec3-jan-2027@hostileenvironmentjobs.com
 DTSTAMP:20261028T000000Z
 DTSTART;VALUE=DATE:20270104
